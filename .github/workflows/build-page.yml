@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - build.py
+      - localize.py
       - assets/logo-map.svg
+      - assets/nguyen-xuan-nuong.svg
       - .github/workflows/build-page.yml
   workflow_dispatch:
 
@@ -24,32 +26,11 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Build themed page
+      - name: Build and localize page
         run: |
           python build.py
           sed -i 's#assets/logo.svg#assets/logo-map.svg#g' index.html
-          python - <<'PY'
-          from pathlib import Path
-          import re
-
-          path = Path('index.html')
-          html = path.read_text(encoding='utf-8')
-          replacement = '''<div class="author-info">
-            <span class="author-role">Cán bộ xã · Phòng Kinh tế</span>
-            <span class="author-name">Nguyễn Xuân Nương</span>
-            <span class="author-sub">Xã Vĩnh Thịnh · tỉnh Gia Lai</span>
-          </div>'''
-          html, count = re.subn(
-              r'<div class="author-info">.*?</div>',
-              replacement,
-              html,
-              count=1,
-              flags=re.S,
-          )
-          if count != 1:
-              raise SystemExit(f'Expected exactly one author-info block, got {count}')
-          path.write_text(html, encoding='utf-8')
-          PY
+          python localize.py
 
       - name: Commit generated page
         run: |
@@ -60,5 +41,5 @@ jobs:
             echo "No generated changes."
             exit 0
           fi
-          git commit -m "Build themed page"
+          git commit -m "Build Vinh Thinh rural planning page"
           git push
