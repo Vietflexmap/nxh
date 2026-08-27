@@ -6,6 +6,7 @@ on:
     paths:
       - build.py
       - localize.py
+      - ui_polish.py
       - assets/logo-map.svg
       - assets/nguyen-xuan-nuong.svg
       - .github/workflows/build-page.yml
@@ -31,6 +32,7 @@ jobs:
           python build.py
           sed -i 's#assets/logo.svg#assets/logo-map.svg#g' index.html
           python localize.py
+          python ui_polish.py
 
       - name: Commit generated page
         run: |
