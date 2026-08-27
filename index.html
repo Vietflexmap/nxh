@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quy trình lập, thẩm định, phê duyệt Quy hoạch đô thị và nông thôn — Thẩm quyền UBND phường, xã</title>
+<title>Quy hoạch nông thôn — Xã Vĩnh Thịnh, tỉnh Gia Lai</title>
 <style>
 :root {
   --navy:  #1A3560; --blue:  #2E5FA3; --lblue: #D6E4F7;
@@ -270,6 +270,27 @@ table.legal-table td,table.data-table td{color:#252525!important;border-bottom-c
 @media(max-width:700px){.page-header-inner{padding:14px 15px!important}.header-logo{width:70px!important;height:70px!important;border-radius:14px!important}.author-card{width:100%;justify-content:center}.tab-btn{min-width:118px!important}.tab-content{padding-left:14px!important;padding-right:14px!important}}
 @media print{body{background:#fff!important}.page-header,.brand-footer{background:#fff8df!important}}
 
+
+/* VĨNH THỊNH LOCAL SCOPE */
+.author-avatar{position:relative!important;background:#fff!important}
+.author-avatar canvas{display:none!important}
+.author-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;border-radius:50%}
+.local-status-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin:10px 0 18px}
+.local-status-card{background:linear-gradient(135deg,#fff9df,#fff);border:1px solid #ead89f;border-left:5px solid var(--gold);border-radius:10px;padding:14px 16px;box-shadow:0 5px 18px rgba(80,55,8,.05)}
+.local-status-card.redline{border-left-color:var(--red);background:linear-gradient(135deg,#fff1ee,#fff)}
+.local-kicker{font-size:9px;letter-spacing:1px;font-weight:900;color:#8b1e1e;text-transform:uppercase;margin-bottom:6px}
+.local-big{font-size:15px;line-height:1.35;font-weight:900;color:#171717;margin-bottom:7px}
+.local-small{font-size:10.5px;line-height:1.55;color:#5d554c}
+.local-link{display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:#7a1218;font-weight:800;font-size:10.5px;border-bottom:1px solid rgba(122,18,24,.25)}
+.local-link:hover{border-bottom-color:#7a1218}
+.quick-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.quick-item{background:#fffdf7;border:1px solid #eadfca;border-top:3px solid var(--gold);border-radius:8px;padding:10px;min-height:100px}
+.quick-item b{display:block;color:#7a1218;font-size:10.5px;margin-bottom:6px}
+.quick-item span{font-size:10px;line-height:1.48;color:#38332e}
+.local-actions{margin:10px 0}
+@media(max-width:900px){.local-status-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.quick-grid{grid-template-columns:1fr}.local-big{font-size:14px}}
+
 </style>
 <link rel="icon" href="assets/logo-map.svg" type="image/svg+xml">
 </head>
@@ -281,391 +302,146 @@ table.legal-table td,table.data-table td{color:#252525!important;border-bottom-c
         <img src="assets/logo-map.svg" alt="Group Pháp lý & Phát triển Dự án">
       </div>
       <div class="page-header-left">
-        <h1>📋 QUY TRÌNH LẬP, THẨM ĐỊNH, PHÊ DUYỆT QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN — THẨM QUYỀN UBND PHƯỜNG, XÃ</h1>
-        <p>Nguồn: Cẩm nang hướng dẫn Sở Quy hoạch – Kiến trúc TP.HCM (7/2026) · Luật QH ĐT&NT 112/2025/QH15, Luật 144/2025/QH15, NQ 260/2025/QH15, NĐ 178/2025, TT 16/2025 &amp; 43/2025/TT-BXD | 8 loại thủ tục thuộc thẩm quyền cấp xã</p>
+        <h1>🌾 CẨM NANG THỰC HÀNH QUY HOẠCH NÔNG THÔN — XÃ VĨNH THỊNH, TỈNH GIA LAI</h1>
+        <p>Tập trung: Quy hoạch chung xã · QHCT khu vực xây dựng · điều chỉnh · hồ sơ · công bố · dữ liệu quy hoạch</p>
       </div>
       <div class="author-card">
         <div class="author-avatar" id="avatarWrap">
-          <canvas id="avatarCanvas"></canvas>
+          <canvas id="avatarCanvas" width="112" height="112" aria-hidden="true"></canvas>
+          <img src="assets/nguyen-xuan-nuong.svg" alt="Nguyễn Xuân Nương — Cán bộ xã · Phòng Kinh tế">
         </div>
         <div class="author-info">
-  <span class="author-role">Cán bộ xã · Phòng Kinh tế</span>
-  <span class="author-name">Nguyễn Xuân Nương</span>
-  <span class="author-sub">Xã Vĩnh Thịnh · tỉnh Gia Lai</span>
-</div>
+          <span class="author-role">Cán bộ xã · Phòng Kinh tế</span>
+          <span class="author-name">Nguyễn Xuân Nương</span>
+          <span class="author-sub">Xã Vĩnh Thịnh · tỉnh Gia Lai</span>
+        </div>
       </div>
     </div>
     <div class="header-gold-bar"></div>
     <div class="header-rainbow-bar"></div>
   </div>
 
-  <div class="tab-bar"><div class="tab-btn active" data-tab="tab0" onclick="switchTab('tab0', this)">Tổng quan & Căn cứ pháp lý</div><div class="tab-btn" data-tab="tab1" onclick="switchTab('tab1', this)">TT1 · QHPK lập mới/tổng thể</div><div class="tab-btn" data-tab="tab2" onclick="switchTab('tab2', this)">TT2 · QHPK điều chỉnh cục bộ</div><div class="tab-btn" data-tab="tab3" onclick="switchTab('tab3', this)">TT3 · QHCT lập mới/tổng thể</div><div class="tab-btn" data-tab="tab4" onclick="switchTab('tab4', this)">TT4 · QHCT điều chỉnh cục bộ</div><div class="tab-btn" data-tab="tab5" onclick="switchTab('tab5', this)">TT5 · Thiết kế đô thị riêng</div><div class="tab-btn" data-tab="tab6" onclick="switchTab('tab6', this)">TT6 · QH tổng mặt bằng</div><div class="tab-btn" data-tab="tab7" onclick="switchTab('tab7', this)">TT7 · QH chung xã tổng thể</div><div class="tab-btn" data-tab="tab8" onclick="switchTab('tab8', this)">TT8 · QH chung xã cục bộ</div><div class="tab-btn" data-tab="tab9" onclick="switchTab('tab9', this)">Checklist & Mẫu biểu</div><div class="tab-btn" data-tab="tab10" onclick="switchTab('tab10', this)">Dữ liệu QH — CSDL Quốc gia (TT39/2026)</div></div>
-
-  <div id="tab0" class="tab-content active"><h2 class="sec-title"><span class="roman">1</span>Căn cứ pháp lý</h2><p class="lead">Cẩm nang được ban hành tháng 7/2026 bởi Sở Quy hoạch – Kiến trúc TP.HCM, áp dụng cho các đồ án/thủ tục quy hoạch đô thị và nông thôn có phạm vi trong 01 đơn vị hành chính cấp phường, xã trên địa bàn TP.HCM.</p><table class="data-table"><thead><tr><th>Văn bản</th><th>Nội dung điều chỉnh</th></tr></thead><tbody><tr><td>Luật Quy hoạch số 112/2025/QH15 (10/12/2025)</td><td>Luật khung về quy hoạch đô thị và nông thôn</td></tr><tr><td>Luật số 144/2025/QH15 (01/01/2026)</td><td>Sửa đổi, bổ sung Luật Quy hoạch đô thị và nông thôn</td></tr><tr><td>Nghị quyết 260/2025/QH15 (11/12/2025)</td><td>Sửa đổi NQ 98/2023/QH15 — cơ chế đặc thù TP.HCM; miễn thủ tục nhiệm vụ QH cho QHPK/QHCT tại TP.HCM</td></tr><tr><td>Nghị định 150/2025/NĐ-CP (12/6/2025)</td><td>Tổ chức cơ quan chuyên môn thuộc UBND tỉnh/xã, phường 2 cấp</td></tr><tr><td>Nghị định 145/2025/NĐ-CP (12/6/2025)</td><td>Phân định thẩm quyền chính quyền địa phương 2 cấp trong lĩnh vực quy hoạch</td></tr><tr><td>Nghị định 178/2025/NĐ-CP (01/7/2025)</td><td>Quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn</td></tr><tr><td>Nghị định 34/2026/NĐ-CP (22/01/2026)</td><td>Sửa đổi, bổ sung Nghị định 178/2025/NĐ-CP</td></tr><tr><td>Thông tư 16/2025/TT-BXD (30/6/2025)</td><td>Quy định chi tiết Luật QH đô thị và nông thôn; Phụ lục I (ký hiệu bản vẽ), Phụ lục II (CSDL quy hoạch)</td></tr><tr><td>Thông tư 43/2025/TT-BXD (09/12/2025)</td><td>Sửa đổi, bổ sung TT 16/2025/TT-BXD — bổ sung Phụ lục III (8 mẫu biểu tờ trình/quyết định)</td></tr><tr><td>Thông tư 17/2025/TT-BXD (30/6/2025)</td><td>Định mức, phương pháp lập và quản lý chi phí quy hoạch đô thị và nông thôn</td></tr><tr><td>Thông tư 35/2023/TT-BTC (31/5/2023)</td><td>Mức thu, chế độ thu/nộp/quản lý phí thẩm định đồ án quy hoạch</td></tr><tr><td>Quyết định 1216/QĐ-BXD (05/8/2025)</td><td>Đính chính NĐ 145/2025 và NĐ 178/2025</td></tr><tr><td>Quyết định 01/2026/QĐ-UBND TP.HCM (05/01/2026)</td><td>Trình tự, thủ tục điều chỉnh cục bộ QH đô thị và nông thôn thuộc thẩm quyền UBND Thành phố</td></tr></tbody></table><h2 class="sec-title"><span class="roman">2</span>Mục đích, phạm vi và nguyên tắc áp dụng</h2><div class="cond-grid"><div class="cond-card blue"><div class="cond-title blue">🎯 Mục đích</div><ul class="cond-list"><li>Hướng dẫn UBND phường, xã thực hiện thống nhất công tác lập, thẩm định, phê duyệt, công bố và quản lý quy hoạch đô thị và nông thôn thuộc thẩm quyền UBND phường, xã.</li><li>Chuẩn hóa quy trình tiếp nhận, kiểm tra điều kiện, xác định loại quy hoạch, tổ chức lập hồ sơ, lấy ý kiến, thẩm định, phê duyệt và cập nhật cơ sở dữ liệu.</li></ul></div><div class="cond-card teal"><div class="cond-title teal">📍 Phạm vi áp dụng</div><ul class="cond-list"><li>Đồ án/thủ tục có phạm vi trong ranh giới 01 đơn vị hành chính cấp phường, xã trên địa bàn TP.HCM.</li><li>Thuộc thẩm quyền phê duyệt của UBND phường, xã — trừ trường hợp pháp luật/UBND Thành phố quy định thuộc thẩm quyền UBND Thành phố, Sở QH-KT, Ban Quản lý khu chức năng hoặc cơ quan chuyên ngành khác.</li></ul></div></div><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Nguyên tắc bắt buộc trước khi chọn quy trình:</strong> Xác định loại đồ án; cấp phê duyệt đồ án gốc; phạm vi thuộc 01 hay từ 02 đơn vị hành chính cấp xã; khu vực có thuộc khu chức năng/do cấp Thành phố quản lý hay không; và quyết định phân cấp, ủy quyền nếu có.</div></div><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Không được:</strong> sử dụng thủ tục điều chỉnh cục bộ để hợp thức hóa nội dung làm thay đổi tính chất, chức năng, ranh giới hoặc giải pháp quy hoạch chính.</div></div><div class="alert succ"><span class="alert-icon">✅</span><div><strong>Miễn thủ tục nhiệm vụ quy hoạch:</strong> Quy hoạch phân khu, quy hoạch chi tiết đô thị và nông thôn trên địa bàn Thành phố không phải thực hiện thủ tục lập, thẩm định, phê duyệt nhiệm vụ quy hoạch (điểm a khoản 3 Điều 1 NQ 260/2025/QH15).</div></div><h2 class="sec-title"><span class="roman">3</span>Bảng 8 loại quy hoạch/thủ tục thuộc thẩm quyền UBND phường, xã</h2><table class="data-table"><thead><tr><th>#</th><th>Loại đồ án/thủ tục</th><th>Cơ quan thẩm định</th><th>Cơ quan phê duyệt/chấp thuận</th></tr></thead><tbody><tr><td>1</td><td>Lập mới/Điều chỉnh tổng thể QH phân khu đô thị</td><td>Phòng Kinh tế (hoặc P. Kinh tế, Hạ tầng và Đô thị) + Hội đồng thẩm định</td><td>UBND cấp xã (trừ trường hợp thuộc thẩm quyền TP)</td></tr><tr><td>2</td><td>Điều chỉnh cục bộ QH phân khu đô thị</td><td>Phòng Kinh tế + Hội đồng thẩm định</td><td>UBND cấp xã nếu thuộc thẩm quyền; nếu vượt thẩm quyền → báo cáo cấp trên</td></tr><tr><td>3</td><td>Lập mới/Điều chỉnh tổng thể QHCT đô thị/QHCT khu vực xây dựng</td><td>Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị</td><td>UBND cấp phường, xã</td></tr><tr><td>4</td><td>Điều chỉnh cục bộ QHCT đô thị/khu vực xây dựng</td><td>Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị</td><td>UBND cấp phường, xã</td></tr><tr><td>5</td><td>Lập mới/Điều chỉnh Thiết kế đô thị riêng</td><td>Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị</td><td>UBND cấp phường, xã</td></tr><tr><td>6</td><td>Lập mới/Điều chỉnh Quy hoạch tổng mặt bằng</td><td>Phòng Kinh tế cấp xã kiểm tra, tham mưu</td><td>Cấp có thẩm quyền phê duyệt QHCT hoặc cơ quan được phân cấp — <b>chấp thuận bằng văn bản</b></td></tr><tr><td>7</td><td>Lập mới/Điều chỉnh tổng thể QH chung xã</td><td>Sở QH-KT hoặc cơ quan được giao (trừ khi đã phân cấp)</td><td>UBND Thành phố; UBND cấp xã chỉ phê duyệt khi được phân cấp, ủy quyền hợp pháp</td></tr><tr><td>8</td><td>Điều chỉnh cục bộ QH chung xã</td><td>Phòng Kinh tế cấp xã kiểm tra, tham mưu</td><td>UBND cấp xã theo QĐ 01/2026/QĐ-UBND (05/01/2026) nếu thuộc thẩm quyền</td></tr></tbody></table><div class="alert info"><span class="alert-icon">💡</span><div><strong>Lưu ý điều tra thực địa:</strong> Đối với QH chung xã (thủ tục 7, 8), mặc định thẩm quyền là UBND Thành phố/Sở QH-KT — UBND xã chỉ có thẩm quyền khi có văn bản phân cấp, ủy quyền cụ thể. Luôn kiểm tra văn bản phân cấp trước khi áp dụng quy trình cấp xã.</div></div><h2 class="sec-title"><span class="roman">📎</span>Sơ đồ mối quan hệ giữa các cấp độ quy hoạch (vị trí trang 7 — bản gốc)</h2><div class="alert warn"><span class="alert-icon">🖼️</span><div><strong>Ghi chú nguồn:</strong> Trang 7 trong file PDF gốc chỉ chứa hình/sơ đồ (không có văn bản trích xuất được). Sơ đồ dưới đây được DỰNG LẠI theo đúng 5 cấp độ quy hoạch quy định tại Luật Quy hoạch đô thị và nông thôn 112/2025/QH15, đối chiếu với phạm vi 8 thủ tục của Cẩm nang — không phải chụp/copy nguyên bản hình ảnh trang 7.</div></div>
-<div class="diagram-wrap" style="background:var(--lgray);border:1px solid #ddd;border-radius:8px;padding:14px 12px;margin:14px 0 18px">
-  <div class="diagram-title" style="font-size:11px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;text-align:center">
-    Sơ đồ mối quan hệ các cấp độ quy hoạch — bản gốc trang 7 (Sở Quy hoạch - Kiến trúc TP.HCM)
+  <div class="tab-bar">
+      <div class="tab-btn active" data-tab="tab0" onclick="switchTab('tab0', this)">Tổng quan · Vĩnh Thịnh</div>
+      <div class="tab-btn" data-tab="tab7" onclick="switchTab('tab7', this)">QH chung xã</div>
+      <div class="tab-btn" data-tab="tab8" onclick="switchTab('tab8', this)">Điều chỉnh QH chung</div>
+      <div class="tab-btn" data-tab="tab3" onclick="switchTab('tab3', this)">QHCT khu vực xây dựng</div>
+      <div class="tab-btn" data-tab="tab4" onclick="switchTab('tab4', this)">Điều chỉnh QHCT</div>
+      <div class="tab-btn" data-tab="tab6" onclick="switchTab('tab6', this)">QH tổng mặt bằng</div>
+      <div class="tab-btn" data-tab="tab9" onclick="switchTab('tab9', this)">Checklist & Mẫu biểu</div>
+      <div class="tab-btn" data-tab="tab10" onclick="switchTab('tab10', this)">Dữ liệu quy hoạch</div>
+    </div><div id="tab0" class="tab-content active">
+<div class="part-banner a">🌾 CẨM NANG THỰC HÀNH QUY HOẠCH NÔNG THÔN — XÃ VĨNH THỊNH · TỈNH GIA LAI</div>
+<div class="local-status-grid">
+  <div class="local-status-card">
+    <div class="local-kicker">QUY HOẠCH HIỆN HÀNH</div>
+    <div class="local-big">Quy hoạch chung xã Vĩnh Thịnh đến năm 2045</div>
+    <p>Được phê duyệt tại <strong>Quyết định số 748/QĐ-UBND ngày 12/11/2025 của UBND xã Vĩnh Thịnh</strong>.</p>
+    <a class="local-link" href="https://vinhthinh.gialai.gov.vn/doanh-nghiep/thong-tin-quy-hoach" target="_blank" rel="noopener">↗ Trang thông tin quy hoạch chính thức của xã</a>
   </div>
-  <div class="hier-diagram-img" role="img" aria-label="Sơ đồ mối quan hệ các cấp độ quy hoạch"></div>
-  <div style="text-align:center;font-size:9.5px;color:#777;margin-top:6px">
-    Nguồn: Cẩm nang hướng dẫn Sở Quy hoạch – Kiến trúc TP.HCM, trang 7 — bản gốc do người dùng cung cấp. Thủ tục 1–5 trong sơ đồ (QHPK, điều chỉnh cục bộ QHPK, QHCT/QHTMB rút gọn, điều chỉnh cục bộ QHCT/QHTMB, thiết kế đô thị riêng) tương ứng các Thủ tục 1–6 trong Cẩm nang ở các tab bên cạnh.
+  <div class="local-status-card redline">
+    <div class="local-kicker">ĐỒ ÁN 1/500 ĐÃ CÔNG BỐ</div>
+    <ul class="plain">
+      <li>Khu thể dục thể thao xã Vĩnh Thịnh.</li>
+      <li>Nhà văn hóa thôn Vĩnh Định, xã Vĩnh Thịnh.</li>
+    </ul>
+    <p class="local-small">Website ưu tiên tra cứu, quản lý và triển khai các hồ sơ quy hoạch nông thôn gắn trực tiếp với địa bàn xã.</p>
   </div>
 </div>
-<h2 class="sec-title"><span class="roman">4</span>Hội đồng thẩm định quy hoạch (áp dụng chung)</h2><table class="data-table"><thead><tr><th>Nội dung</th><th>Quy định cụ thể</th></tr></thead><tbody><tr><td>Thẩm quyền thành lập</td><td>Chủ tịch UBND cấp phường, xã ban hành Quyết định thành lập Hội đồng thẩm định và Quy chế hoạt động</td></tr><tr><td>Thành viên bắt buộc</td><td>Chủ tịch/Phó Chủ tịch UBND cấp xã làm Chủ tịch Hội đồng; đại diện Phòng Kinh tế/P.KT-HT-ĐT làm cơ quan thường trực; đại diện địa chính, tài chính, tư pháp, văn phòng UBND</td></tr><tr><td>Thành viên mời</td><td>Văn bản ý kiến Sở QH-KT phải lấy TRƯỚC khi họp Hội đồng (thuộc thẩm quyền cấp xã); mời thêm hạ tầng kỹ thuật, giao thông, môi trường, PCCC, di tích, MTTQ, chuyên gia nếu cần</td></tr><tr><td>Số lượng thành viên</td><td>Nên là số lẻ; bảo đảm đủ chuyên môn theo nội dung hồ sơ</td></tr><tr><td>Nguyên tắc hoạt động</td><td>Làm việc tập thể, dân chủ, công khai, có biên bản; không thay thế trách nhiệm thẩm định của Phòng Kinh tế và trách nhiệm quyết định của UBND cấp xã</td></tr></tbody></table><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Với hồ sơ đơn giản:</strong> Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị có thể tổ chức thẩm định chuyên môn mà không cần thành lập Hội đồng, nhưng vẫn phải có báo cáo thẩm định đầy đủ.</div></div><h2 class="sec-title"><span class="roman">5</span>Công bố, quản lý dữ liệu & cung cấp thông tin quy hoạch</h2><div class="cond-grid"><div class="cond-card blue"><div class="cond-title blue">📢 Công bố sau phê duyệt</div><ul class="cond-list"><li>Chậm nhất 15 ngày kể từ ngày phê duyệt phải tổ chức công bố công khai.</li><li>Nội dung: quyết định phê duyệt, bản vẽ chính, thuyết minh tóm tắt, quy định quản lý, phạm vi ranh giới, chỉ tiêu quản lý chủ yếu, đầu mối cung cấp thông tin.</li><li>Hình thức: niêm yết tại trụ sở UBND xã, cổng/trang TTĐT, thông báo khu dân cư, trưng bày bản vẽ hoặc hội nghị công bố.</li></ul></div><div class="cond-card teal"><div class="cond-title teal">🗂️ Cung cấp thông tin quy hoạch</div><ul class="cond-list"><li>Đầu mối: Phòng Kinh tế/P.KT-HT-ĐT hoặc bộ phận một cửa.</li><li>Nguyên tắc: cung cấp đúng hồ sơ mới nhất; không thay thế thủ tục chấp thuận đầu tư, giao đất, cấp phép xây dựng.</li><li>Nếu khu vực đang lập/điều chỉnh quy hoạch: văn bản cung cấp thông tin phải ghi rõ tình trạng đang rà soát/điều chỉnh.</li></ul></div></div><h2 class="sec-title"><span class="roman">6</span>Cắm mốc giới sau khi quy hoạch được duyệt</h2><p class="lead">Áp dụng khi cần xác định ngoài thực địa: chỉ giới đường đỏ đường giao thông/công trình đầu mối hạ tầng kỹ thuật (QHPK); chỉ giới đường đỏ, chỉ giới xây dựng, cốt xây dựng, ranh giới cấm xây dựng (QHCT); ranh giới bảo vệ, hành lang an toàn, không gian công cộng.</p><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--navy)">📍 QUY TRÌNH CẮM MỐC — 7 BƯỚC</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Xác định nhu cầu, phạm vi cắm mốc</div>
-      <div class="step-org">Phòng Kinh tế/P.KT-HT-ĐT</div>
-      <div class="step-detail">Danh mục vị trí cần cắm mốc, bản đồ phạm vi</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Lựa chọn đơn vị đo đạc</div>
-      <div class="step-org">UBND xã / đơn vị được giao</div>
-      <div class="step-detail">Quyết định giao nhiệm vụ/hợp đồng</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Lập hồ sơ cắm mốc</div>
-      <div class="step-org">Đơn vị đo đạc/tư vấn</div>
-      <div class="step-detail">Thuyết minh, bản vẽ mốc, tọa độ, bảng thống kê mốc</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Thẩm định, phê duyệt hồ sơ cắm mốc</div>
-      <div class="step-org">Phòng Kinh tế/P.KT-HT-ĐT</div>
-      <div class="step-detail">Báo cáo kiểm tra, quyết định phê duyệt</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Tổ chức cắm mốc thực địa</div>
-      <div class="step-org">Đơn vị đo đạc/UBND xã</div>
-      <div class="step-detail">Biên bản cắm mốc, ảnh mốc, tọa độ, sơ đồ mốc</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Bàn giao, lưu trữ, quản lý mốc</div>
-      <div class="step-org">UBND xã, tổ dân phố</div>
-      <div class="step-detail">Biên bản bàn giao, hồ sơ lưu</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">7</div>
-      <div class="step-title">Kiểm tra, khôi phục mốc mất/hư hỏng</div>
-      <div class="step-org">UBND xã/Phòng Kinh tế</div>
-      <div class="step-detail">Biên bản kiểm tra, hồ sơ khôi phục</div>
-      <div class="step-time">⏱ —</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">7</span>Bảng tiến độ tổng hợp — kiểm soát nội bộ 8 thủ tục</h2><table class="data-table"><thead><tr><th>Loại thủ tục</th><th>Tiến độ thông thường</th><th>Tiến độ rút gọn/ưu tiên</th><th>Ghi chú kiểm soát</th></tr></thead><tbody><tr><td>Lập mới/Điều chỉnh tổng thể QHPK; QH chung xã (thẩm quyền riêng)</td><td>4–8 tháng</td><td>3–5 tháng</td><td>Phải xác định rõ loại quy hoạch, thẩm quyền, căn cứ trước khi áp dụng tiến độ</td></tr><tr><td>Điều chỉnh cục bộ QHPK</td><td>2–4 tháng</td><td>45–75 ngày</td><td>Kiểm tra chặt điều kiện điều chỉnh cục bộ</td></tr><tr><td>Lập mới/điều chỉnh QHCT/QHCT khu vực xây dựng</td><td>3–6 tháng</td><td>2–4 tháng</td><td>Hồ sơ pháp lý đất đai/dự án rõ ràng có thể rút ngắn</td></tr><tr><td>Điều chỉnh cục bộ QHCT/khu vực xây dựng</td><td>45–90 ngày</td><td>30–60 ngày</td><td>Phù hợp điều chỉnh nhỏ, ít tác động hạ tầng</td></tr><tr><td>Quy hoạch tổng mặt bằng</td><td>≤ 15 ngày kể từ ngày nhận đủ hồ sơ hợp lệ</td><td>Không áp dụng "rút gọn" khác thời hạn pháp luật</td><td>Thủ tục chấp thuận bằng văn bản, không tổ chức thẩm định/phê duyệt đồ án</td></tr><tr><td>Thiết kế đô thị riêng</td><td>3–5 tháng</td><td>2–3 tháng</td><td>Tùy phạm vi tuyến đường/ô phố và mức độ lấy ý kiến</td></tr></tbody></table><div class="alert warn"><span class="alert-icon">⏰</span><div><strong>Nguyên tắc áp dụng tiến độ:</strong> Các khoảng thời gian trên là thời gian quản lý kiểm soát nội bộ, KHÔNG thay thế thời hạn pháp luật quy định. Không tính thời gian tư vấn/cơ quan tổ chức lập chỉnh sửa, bổ sung hồ sơ.</div></div></div><div id="tab1" class="tab-content"><div class="part-banner a">📁 THỦ TỤC 1 — LẬP MỚI / ĐIỀU CHỈNH TỔNG THỂ QUY HOẠCH PHÂN KHU ĐÔ THỊ / QUY HOẠCH CHUNG XÃ</div><p class="lead">Áp dụng đối với QH phân khu đô thị/QH chung xã có ranh quy hoạch trong phạm vi 01 đơn vị hành chính cấp phường, xã; thuộc thẩm quyền tổ chức lập, thẩm định, phê duyệt của UBND cấp phường, xã (và phải được UBND Thành phố phân cấp, ủy quyền).</p><h2 class="sec-title"><span class="roman">1</span>Điều kiện áp dụng</h2><div class="cond-grid"><div class="cond-card blue"><div class="cond-title blue">✅ Điều kiện áp dụng chính</div><ul class="cond-list"><li>Phạm vi thuộc địa giới hành chính của 01 đơn vị hành chính cấp xã.</li><li>Không thuộc khu chức năng hoặc trường hợp do cấp Thành phố/cơ quan khác tổ chức lập, phê duyệt.</li></ul></div><div class="cond-card teal"><div class="cond-title teal">🏢 Cơ quan tổ chức lập</div><ul class="cond-list"><li>UBND cấp xã tổ chức lập; giao cơ quan chuyên môn, đơn vị trực thuộc hoặc nhà đầu tư được giao theo quy định thực hiện.</li><li>Thẩm định: Phòng Kinh tế (hoặc P. Kinh tế, Hạ tầng và Đô thị) + Hội đồng thẩm định.</li></ul></div></div><h2 class="sec-title"><span class="roman">2</span>Quy trình thực hiện — 11 bước, 2 giai đoạn</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--red)">⛔ GIAI ĐOẠN I — CHUẨN BỊ (bước 1–5)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Xác định căn cứ lập mới / báo cáo rà soát</div>
-      <div class="step-org">UBND cấp xã tổ chức lập</div>
-      <div class="step-detail">Đưa vào kế hoạch, danh mục triển khai</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Rà soát, đánh giá điều kiện điều chỉnh</div>
-      <div class="step-org">Cơ quan được UBND xã giao</div>
-      <div class="step-detail">Chỉ áp dụng với điều chỉnh tổng thể/cục bộ</div>
-      <div class="step-time">⏱ Theo quy mô hồ sơ</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Phê duyệt kế hoạch, danh mục, kinh phí; chấp thuận chủ trương</div>
-      <div class="step-org">UBND cấp phường, xã</div>
-      <div class="step-detail">Chấp thuận chủ trương điều chỉnh tổng thể chỉ khi pháp luật quy định</div>
-      <div class="step-time">⏱ 7 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Thẩm định, phê duyệt đề cương, dự toán</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Theo TT 17/2025/TT-BXD</div>
-      <div class="step-time">⏱ 7–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Bố trí kinh phí, lựa chọn tư vấn</div>
-      <div class="step-org">UBND xã, tài chính, tư vấn</div>
-      <div class="step-detail">Quyết định giao nhiệm vụ / hợp đồng tư vấn</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div></div>
-    </div><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--blue)">📘 GIAI ĐOẠN II — LẬP, THẨM ĐỊNH, PHÊ DUYỆT (bước 6–11)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Lập đồ án quy hoạch</div>
-      <div class="step-org">Tư vấn / nhà đầu tư được giao (NQ 260/2025)</div>
-      <div class="step-detail">Hồ sơ theo TT 16/2025 và TT 43/2025</div>
-      <div class="step-time">⏱ Theo NĐ 178/2025/NĐ-CP</div>
-    </div><div class="flow-step">
-      <div class="step-num">7</div>
-      <div class="step-title">Lấy ý kiến cơ quan/cộng đồng + văn bản Sở QH-KT</div>
-      <div class="step-org">UBND xã chủ trì</div>
-      <div class="step-detail">Lấy ý kiến Sở QH-KT trước khi họp Hội đồng thẩm định</div>
-      <div class="step-time">⏱ 20–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">8</div>
-      <div class="step-title">Tiếp thu, giải trình, hoàn thiện hồ sơ</div>
-      <div class="step-org">Tư vấn / Phòng Kinh tế</div>
-      <div class="step-detail">Báo cáo tiếp thu, hồ sơ hoàn thiện</div>
-      <div class="step-time">⏱ 15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">9</div>
-      <div class="step-title">Thẩm định, họp Hội đồng, ban hành báo cáo thẩm định</div>
-      <div class="step-org">Phòng Kinh tế + Hội đồng thẩm định</div>
-      <div class="step-detail">Không tính thời gian chỉnh sửa, bổ sung</div>
-      <div class="step-time">⏱ Theo thời hạn pháp luật</div>
-    </div><div class="flow-step">
-      <div class="step-num">10</div>
-      <div class="step-title">Phê duyệt quy hoạch và quy định quản lý</div>
-      <div class="step-org">UBND cấp phường, xã</div>
-      <div class="step-detail">Không ấn định 07 ngày nếu văn bản không quy định</div>
-      <div class="step-time">⏱ Theo thời hạn pháp luật</div>
-    </div><div class="flow-step">
-      <div class="step-num">11</div>
-      <div class="step-title">Kiểm tra, đóng dấu xác nhận, công bố, cập nhật CSDL</div>
-      <div class="step-org">VP UBND + Phòng Kinh tế + Sở QH-KT nếu có yêu cầu</div>
-      <div class="step-detail">Hồ sơ lưu, thông báo công bố, dữ liệu cập nhật</div>
-      <div class="step-time">⏱ ≤ 15 ngày sau phê duyệt</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">3</span>Điều kiện điều chỉnh tổng thể (khi cần điều chỉnh thay vì lập mới)</h2><table class="data-table"><thead><tr><th>Trường hợp gợi ý áp dụng</th><th>Yêu cầu chứng minh</th></tr></thead><tbody><tr><td>Thay đổi mục tiêu, tính chất, chức năng chính của khu vực</td><td>Phân tích căn cứ pháp lý/quy hoạch cấp trên và tác động phát triển đô thị</td></tr><tr><td>Thay đổi lớn về cơ cấu sử dụng đất, dân số, hệ thống hạ tầng khung</td><td>Bảng so sánh chỉ tiêu trước - sau; đánh giá khả năng đáp ứng hạ tầng</td></tr><tr><td>Quy hoạch cấp trên thay đổi làm quy hoạch hiện hành không còn phù hợp</td><td>Trích dẫn nội dung quy hoạch cấp trên; xác định nội dung phải điều chỉnh</td></tr><tr><td>Yêu cầu phát triển KT-XH, quốc phòng, an ninh, môi trường có tác động rộng</td><td>Đánh giá tác động đa ngành; ý kiến cơ quan chuyên ngành nếu cần</td></tr><tr><td>Nhiều nội dung điều chỉnh cục bộ tích lũy làm thay đổi bản chất đồ án</td><td>Tổng hợp các lần điều chỉnh, đánh giá ảnh hưởng tổng hợp</td></tr></tbody></table><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Nguyên tắc loại trừ:</strong> Điều chỉnh tổng thể không được xử lý bằng thủ tục điều chỉnh cục bộ.</div></div><h2 class="sec-title"><span class="roman">4</span>Thẩm quyền giải quyết</h2><div class="auth-grid"><div class="auth-box primary"><div class="auth-title" style="color:var(--blue)">🏢 CƠ QUAN CHỦ TRÌ</div><ul class="auth-list"><li><strong>UBND cấp xã</strong> — tổ chức lập, phê duyệt (khi được phân cấp)</li><li><strong>Phòng Kinh tế / P.KT-HT-ĐT</strong> — cơ quan thường trực thẩm định</li></ul></div><div class="auth-box secondary"><div class="auth-title" style="color:var(--teal)">🤝 PHỐI HỢP</div><ul class="auth-list"><li>Hội đồng thẩm định quy hoạch (thành lập theo quy mô hồ sơ)</li><li>Sở Quy hoạch - Kiến trúc TP.HCM — cho ý kiến bằng văn bản bắt buộc trước khi họp Hội đồng thẩm định</li></ul></div></div><h2 class="sec-title"><span class="roman">5</span>Phân tích vấn đề pháp lý / red flag</h2><div class="alert warn"><span class="alert-icon">⚖️</span><div><strong>Tiến độ kiểm soát nội bộ:</strong> 4–8 tháng (thông thường), 3–5 tháng (rút gọn) — không thay thế thời hạn pháp luật; không tính thời gian tư vấn chỉnh sửa, bổ sung hồ sơ.</div></div><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Miễn nhiệm vụ quy hoạch:</strong> QHPK đô thị không phải thực hiện thủ tục lập, thẩm định, phê duyệt nhiệm vụ quy hoạch tại TP.HCM (NQ 260/2025/QH15) — bỏ qua Mẫu 01–04 (nhiệm vụ QH) ở Tab Checklist.</div></div></div><div id="tab2" class="tab-content"><div class="part-banner a">📁 THỦ TỤC 2 — ĐIỀU CHỈNH CỤC BỘ QUY HOẠCH PHÂN KHU ĐÔ THỊ / QUY HOẠCH CHUNG XÃ</div><p class="lead">Phạm vi điều chỉnh thuộc 01 đơn vị hành chính cấp xã; đáp ứng điều kiện điều chỉnh cục bộ; không làm thay đổi tính chất, chức năng chính, phạm vi ranh giới toàn đồ án và giải pháp quy hoạch chính.</p><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện — 7 bước</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--teal)">📗 QUY TRÌNH ĐIỀU CHỈNH CỤC BỘ</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Lập báo cáo rà soát quy hoạch</div>
-      
-      <div class="step-detail">Rà soát đồ án gốc, cấp phê duyệt, phạm vi 01/02 đơn vị xã; đánh giá điều kiện điều chỉnh cục bộ</div>
-      <div class="step-time">⏱ 7–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Xác định thẩm quyền, chấp thuận triển khai</div>
-      <div class="step-org">UBND cấp xã</div>
-      <div class="step-detail">Vượt thẩm quyền hoặc đồ án gốc do TP phê duyệt → báo cáo Sở QH-KT/UBND TP</div>
-      <div class="step-time">⏱ 07 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Lập hồ sơ điều chỉnh cục bộ</div>
-      
-      <div class="step-detail">Theo TT 16/2025/TT-BXD và TT 43/2025/TT-BXD</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Lấy ý kiến cơ quan, cộng đồng, Sở QH-KT</div>
-      <div class="step-org">UBND cấp xã</div>
-      <div class="step-detail">Lấy ý kiến Sở QH-KT trước khi họp Hội đồng thẩm định</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Thẩm định hồ sơ điều chỉnh cục bộ</div>
-      <div class="step-org">Cơ quan chuyên môn + Hội đồng thẩm định</div>
-      <div class="step-detail">Tiếp thu, giải trình, ban hành báo cáo thẩm định chính thức</div>
-      <div class="step-time">⏱ 10–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Phê duyệt điều chỉnh cục bộ</div>
-      <div class="step-org">UBND cấp phường, xã</div>
-      <div class="step-detail">Ban hành quyết định phê duyệt</div>
-      <div class="step-time">⏱ 05–10 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">7</div>
-      <div class="step-title">Cập nhật hồ sơ gốc, công bố, cập nhật CSDL</div>
-      
-      <div class="step-detail">Bảo đảm bản vẽ, quy định quản lý sau điều chỉnh thống nhất với hồ sơ gốc</div>
-      <div class="step-time">⏱ ≤ 15 ngày</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">2</span>Điều kiện điều chỉnh cục bộ (bắt buộc kiểm soát đủ 7 tiêu chí)</h2><div class="cond-grid"><div class="cond-card teal"><div class="cond-title teal">📐 Phạm vi & Tính chất</div><ul class="cond-list"><li>Chỉ điều chỉnh 1 phần khu vực, ô phố, lô đất, tuyến hạ tầng hoặc chỉ tiêu cục bộ — không đổi phạm vi ranh giới toàn đồ án.</li><li>Không làm thay đổi tính chất, chức năng chính của khu vực đã được phê duyệt.</li></ul></div><div class="cond-card blue"><div class="cond-title blue">🏗️ Giải pháp & Chỉ tiêu</div><ul class="cond-list"><li>Không thay đổi cấu trúc giao thông chính, mạng hạ tầng khung, phân khu chức năng chủ đạo.</li><li>Không tăng dân số, mật độ, tầng cao, hệ số SDĐ vượt khả năng đáp ứng hạ tầng và quy chuẩn.</li></ul></div><div class="cond-card gold"><div class="cond-title gold">🔌 Hạ tầng kỹ thuật - xã hội</div><ul class="cond-list"><li>Có đánh giá năng lực tiếp nhận; nếu tăng tải phải có giải pháp bổ sung hạ tầng tương ứng.</li></ul></div><div class="cond-card purple"><div class="cond-title purple">📋 Quy hoạch cấp trên & Lấy ý kiến</div><ul class="cond-list"><li>Phù hợp quy hoạch cấp trên, không phát sinh mâu thuẫn với đồ án liền kề.</li><li>Phải lấy ý kiến đối tượng chịu tác động trực tiếp nếu ảnh hưởng quyền lợi, giao thông, hạ tầng, môi trường, cảnh quan.</li></ul></div></div><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Nguyên tắc loại trừ:</strong> Nếu nội dung đề xuất làm thay đổi tính chất, chức năng chính, quy mô ranh giới đồ án, cấu trúc giao thông chính, chỉ tiêu dân số vượt khả năng hạ tầng hoặc không còn phù hợp quy hoạch cấp trên → chuyển sang điều chỉnh tổng thể hoặc báo cáo cấp có thẩm quyền, KHÔNG xử lý bằng điều chỉnh cục bộ.</div></div><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Chưa đủ cơ sở kết luận:</strong> Khi chưa đủ cơ sở kết luận là điều chỉnh cục bộ, Phòng chuyên môn phải yêu cầu lập báo cáo đánh giá bổ sung hoặc báo cáo UBND cấp xã xin ý kiến Sở QH-KT/cơ quan cấp trên trước khi tiếp tục xử lý.</div></div><h2 class="sec-title"><span class="roman">3</span>Thẩm quyền giải quyết</h2><div class="auth-grid"><div class="auth-box primary"><div class="auth-title" style="color:var(--blue)">🏢 THẨM QUYỀN PHÊ DUYỆT</div><ul class="auth-list"><li>UBND cấp xã nếu thuộc thẩm quyền</li><li>Nếu đồ án gốc hoặc nội dung điều chỉnh thuộc thẩm quyền cấp TP → báo cáo, trình cấp có thẩm quyền</li></ul></div><div class="auth-box secondary"><div class="auth-title" style="color:var(--teal)">⏱️ TIẾN ĐỘ KIỂM SOÁT NỘI BỘ</div><ul class="auth-list"><li>Thông thường: 2–4 tháng</li><li>Rút gọn/ưu tiên: 45–75 ngày (phải kiểm tra chặt điều kiện điều chỉnh cục bộ trước khi áp dụng)</li></ul></div></div></div><div id="tab3" class="tab-content"><div class="part-banner a" style="background:var(--lpurple);color:var(--purple);border-left-color:var(--purple)">📁 THỦ TỤC 3 — LẬP MỚI / ĐIỀU CHỈNH TỔNG THỂ QUY HOẠCH CHI TIẾT ĐÔ THỊ / QHCT KHU VỰC XÂY DỰNG</div><p class="lead">Phạm vi thuộc 01 đơn vị hành chính cấp xã; có QH phân khu hoặc quy hoạch cấp trên làm cơ sở; không thuộc khu chức năng hoặc trường hợp do cấp Thành phố/cơ quan khác quản lý.</p><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện — 9 bước, 2 giai đoạn</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--red)">⛔ GIAI ĐOẠN I — CHUẨN BỊ (bước 1–3)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Lập báo cáo đề xuất chủ trương, danh mục, kế hoạch</div>
-      <div class="step-org">Ban QLDA / Văn phòng UBND</div>
-      <div class="step-detail">Tổ chức lập báo cáo đề xuất chủ trương</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Phê duyệt chủ trương/danh mục/kế hoạch kinh phí</div>
-      <div class="step-org">Phòng Kinh tế kiểm tra → UBND cấp xã phê duyệt</div>
-      <div class="step-detail">Kiểm tra phù hợp QHPK/quy hoạch cấp trên, ranh đất, chủ trương đầu tư</div>
-      <div class="step-time">⏱ 7 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Lập đề cương, dự toán, lựa chọn tư vấn</div>
-      
-      <div class="step-detail">Theo quy định quản lý chi phí quy hoạch và lựa chọn nhà thầu tư vấn</div>
-      <div class="step-time">⏱ 7–15 ngày</div>
-    </div></div>
-    </div><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--purple)">📘 GIAI ĐOẠN II — LẬP, THẨM ĐỊNH, PHÊ DUYỆT (bước 4–9)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Lập hồ sơ QHCT</div>
-      
-      <div class="step-detail">Theo TT 16/2025/TT-BXD và TT 43/2025/TT-BXD</div>
-      <div class="step-time">⏱ Theo NĐ 178/2025/NĐ-CP</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Lấy ý kiến</div>
-      
-      <div class="step-detail">Cộng đồng, cơ quan chuyên môn, tổ chức chịu tác động</div>
-      <div class="step-time">⏱ 20–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Tiếp thu, hoàn thiện</div>
-      
-      <div class="step-detail">Báo cáo giải trình kèm hồ sơ chỉnh sửa</div>
-      <div class="step-time">⏱ 10–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">7</div>
-      <div class="step-title">Thẩm định</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Kiểm tra phù hợp QHPK, quy chuẩn, chỉ tiêu, hạ tầng</div>
-      <div class="step-time">⏱ 15–20 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">8</div>
-      <div class="step-title">Phê duyệt</div>
-      <div class="step-org">UBND cấp phường, xã</div>
-      <div class="step-detail">Nếu thuộc thẩm quyền</div>
-      <div class="step-time">⏱ 07 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">9</div>
-      <div class="step-title">Công bố, cập nhật, quản lý thực hiện</div>
-      
-      <div class="step-detail">Làm cơ sở cấp phép, giao đất, triển khai dự án</div>
-      <div class="step-time">⏱ ≤ 15 ngày</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">2</span>Yêu cầu hồ sơ theo loại đồ án</h2><table class="data-table"><thead><tr><th>Thành phần bản vẽ/thuyết minh tối thiểu</th><th>Tài liệu pháp lý kèm theo</th></tr></thead><tbody><tr><td>Tổng mặt bằng SDĐ; tổ chức không gian kiến trúc cảnh quan; giao thông, chỉ giới đường đỏ/chỉ giới xây dựng; hạ tầng kỹ thuật; cắm mốc; quy định quản lý</td><td>Pháp lý đất đai/dự án; QHPK hoặc quy hoạch cấp trên; ý kiến cộng đồng/cơ quan; báo cáo tiếp thu</td></tr></tbody></table><h2 class="sec-title"><span class="roman">3</span>Thẩm quyền giải quyết</h2><div class="auth-grid"><div class="auth-box primary"><div class="auth-title" style="color:var(--blue)">🏢 CƠ QUAN TỔ CHỨC LẬP</div><ul class="auth-list"><li>UBND cấp xã; giao cơ quan chuyên môn, đơn vị trực thuộc hoặc nhà đầu tư được giao theo NQ 260/2025/QH15 thực hiện</li></ul></div><div class="auth-box secondary"><div class="auth-title" style="color:var(--teal)">✅ THẨM ĐỊNH & PHÊ DUYỆT</div><ul class="auth-list"><li>Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị phường, xã thẩm định</li><li>UBND cấp phường, xã phê duyệt</li></ul></div></div><h2 class="sec-title"><span class="roman">4</span>Phân tích vấn đề pháp lý / red flag</h2><div class="alert warn"><span class="alert-icon">⚖️</span><div><strong>Tiến độ kiểm soát:</strong> 3–6 tháng (thông thường); 2–4 tháng (rút gọn nếu hồ sơ pháp lý đất đai/dự án rõ ràng).</div></div><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Miễn nhiệm vụ quy hoạch:</strong> QHCT đô thị/khu vực xây dựng tại TP.HCM không phải lập, thẩm định, phê duyệt nhiệm vụ quy hoạch (NQ 260/2025/QH15) — chỉ áp dụng Mẫu 05–08 (tờ trình/báo cáo thẩm định/quyết định phê duyệt quy hoạch) tại Tab Checklist, bỏ qua Mẫu 01–04.</div></div></div><div id="tab4" class="tab-content"><div class="part-banner a" style="background:var(--lorng);color:var(--orange);border-left-color:var(--orange)">📁 THỦ TỤC 4 — ĐIỀU CHỈNH CỤC BỘ QUY HOẠCH CHI TIẾT ĐÔ THỊ / QHCT KHU VỰC XÂY DỰNG</div><p class="lead">Nội dung điều chỉnh đáp ứng điều kiện điều chỉnh cục bộ; không vượt quá phạm vi, tính chất, chức năng và chỉ tiêu kiểm soát được phép.</p><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện — 9 bước, 2 giai đoạn</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--red)">⛔ GIAI ĐOẠN I — CHUẨN BỊ (bước 1–3)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Lập báo cáo rà soát quy hoạch</div>
-      <div class="step-org">Ban QLDA / Văn phòng UBND</div>
-      <div class="step-detail">Tổ chức lập báo cáo rà soát quy hoạch</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Phê duyệt chủ trương/danh mục/kinh phí</div>
-      <div class="step-org">Phòng Kinh tế kiểm tra → UBND xã phê duyệt</div>
-      <div class="step-detail">Kiểm tra điều kiện điều chỉnh cục bộ QHCT</div>
-      <div class="step-time">⏱ 7 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Lập đề cương, dự toán, lựa chọn tư vấn</div>
-      
-      <div class="step-detail">Theo quy định quản lý chi phí và lựa chọn nhà thầu tư vấn</div>
-      <div class="step-time">⏱ 7–15 ngày</div>
-    </div></div>
-    </div><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--orange)">📗 GIAI ĐOẠN II — LẬP, THẨM ĐỊNH, PHÊ DUYỆT (bước 4–9)</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Lập hồ sơ Điều chỉnh cục bộ QHCT</div>
-      
-      <div class="step-detail">Theo TT 16/2025/TT-BXD và TT 43/2025/TT-BXD</div>
-      <div class="step-time">⏱ 30–45 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Lấy ý kiến</div>
-      <div class="step-org">Phòng Kinh tế</div>
-      <div class="step-detail">Cộng đồng, cơ quan chuyên môn, tổ chức chịu tác động</div>
-      <div class="step-time">⏱ 20–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Tiếp thu, hoàn thiện</div>
-      
-      <div class="step-detail">Báo cáo giải trình kèm hồ sơ chỉnh sửa</div>
-      <div class="step-time">⏱ 10–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">7</div>
-      <div class="step-title">Thẩm định</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Kiểm tra phù hợp QHPK/quy hoạch cấp trên, quy chuẩn, chỉ tiêu, hạ tầng</div>
-      <div class="step-time">⏱ 15–20 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">8</div>
-      <div class="step-title">Phê duyệt</div>
-      <div class="step-org">UBND cấp phường, xã</div>
-      <div class="step-detail">Nếu thuộc thẩm quyền</div>
-      <div class="step-time">⏱ 07 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">9</div>
-      <div class="step-title">Công bố, cập nhật, quản lý thực hiện</div>
-      
-      <div class="step-detail">Làm cơ sở cấp phép, giao đất, triển khai dự án</div>
-      <div class="step-time">⏱ ≤ 15 ngày</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">2</span>Yêu cầu hồ sơ điều chỉnh cục bộ</h2><table class="data-table"><thead><tr><th>Thành phần bản vẽ/thuyết minh tối thiểu</th><th>Tài liệu pháp lý kèm theo</th></tr></thead><tbody><tr><td>Thuyết minh nội dung điều chỉnh; bản vẽ khu vực điều chỉnh; bảng so sánh chỉ tiêu trước - sau; dự thảo cập nhật quy định quản lý</td><td>Báo cáo rà soát/đánh giá điều kiện điều chỉnh cục bộ; ý kiến liên quan; hồ sơ quy hoạch gốc</td></tr></tbody></table><div class="alert warn"><span class="alert-icon">⚖️</span><div><strong>Tiến độ kiểm soát:</strong> 45–90 ngày (thông thường); 30–60 ngày (rút gọn, phù hợp điều chỉnh nhỏ, ít tác động hạ tầng).</div></div><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Ranh giới với điều chỉnh tổng thể:</strong> Áp dụng chung nguyên tắc loại trừ tại Thủ tục 2 — không dùng điều chỉnh cục bộ để hợp thức hóa thay đổi lớn về tính chất, ranh giới, cấu trúc giao thông chính.</div></div></div><div id="tab5" class="tab-content"><div class="part-banner a" style="background:var(--lgold);color:#7d5a00;border-left-color:var(--gold)">📁 THỦ TỤC 5 — LẬP MỚI / ĐIỀU CHỈNH THIẾT KẾ ĐÔ THỊ RIÊNG</div><p class="lead">Áp dụng cho ô phố, tuyến đường đã ổn định chức năng sử dụng đất, cần quản lý kiến trúc cảnh quan, bảo tồn hoặc hạn chế phát triển.</p><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện — 6 bước</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--gold)">🏛️ QUY TRÌNH THIẾT KẾ ĐÔ THỊ RIÊNG</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Lập báo cáo đề xuất, xác định khu vực</div>
-      <div class="step-org">Ban QLDA / Văn phòng UBND</div>
-      <div class="step-detail">Ô phố, tuyến đường ổn định chức năng, cần quản lý kiến trúc cảnh quan, bảo tồn hoặc hạn chế phát triển</div>
-      <div class="step-time">⏱ 10–15 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Lập đề cương, dự toán, lựa chọn tư vấn</div>
-      <div class="step-org">Ban QLDA / Văn phòng UBND</div>
-      <div class="step-detail">Xác định phạm vi, yêu cầu quản lý, sản phẩm, kinh phí</div>
-      <div class="step-time">⏱ 15–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Khảo sát, lập hồ sơ thiết kế đô thị riêng</div>
-      <div class="step-org">Tư vấn</div>
-      <div class="step-detail">Quy định tầng cao, khoảng lùi, hình khối, màu sắc, vật liệu, biển hiệu, cây xanh, chiếu sáng, không gian công cộng</div>
-      <div class="step-time">⏱ 30–45 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Lấy ý kiến cộng đồng, chuyên gia, cơ quan quản lý</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Tập trung khả năng thực thi và đồng thuận cộng đồng</div>
-      <div class="step-time">⏱ 20–30 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Thẩm định, phê duyệt</div>
-      <div class="step-org">Phòng Kinh tế thẩm định → UBND cấp xã phê duyệt</div>
-      <div class="step-detail"></div>
-      <div class="step-time">⏱ 15–20 ngày</div>
-    </div><div class="flow-step">
-      <div class="step-num">6</div>
-      <div class="step-title">Công bố và áp dụng quản lý</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Làm cơ sở quản lý kiến trúc, cấp phép xây dựng, chỉnh trang đô thị</div>
-      <div class="step-time">⏱ ≤ 15 ngày</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">2</span>Nội dung quản lý đặc thù</h2><table class="data-table"><thead><tr><th>Nhóm nội dung quản lý</th><th>Yêu cầu cụ thể</th></tr></thead><tbody><tr><td>Kiến trúc công trình</td><td>Tầng cao, khoảng lùi, hình khối, mái, màu sắc, vật liệu</td></tr><tr><td>Cảnh quan đô thị</td><td>Biển hiệu, cây xanh, chiếu sáng, không gian công cộng</td></tr><tr><td>Pháp lý kèm theo</td><td>Quy hoạch cấp trên; báo cáo đề xuất; ý kiến cộng đồng, chuyên gia, cơ quan quản lý</td></tr></tbody></table><div class="alert warn"><span class="alert-icon">⚖️</span><div><strong>Tiến độ kiểm soát:</strong> 3–5 tháng (thông thường); 2–3 tháng (rút gọn) — tùy phạm vi tuyến đường/ô phố và mức độ lấy ý kiến.</div></div><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Thẩm quyền:</strong> Nhà đầu tư hoặc VP UBND/Ban QLDA cấp xã tổ chức lập; Phòng Kinh tế (hoặc P.KT-HT-ĐT) thẩm định; UBND cấp phường, xã phê duyệt.</div></div></div><div id="tab6" class="tab-content"><div class="part-banner a" style="background:var(--lred);color:var(--red);border-left-color:var(--red)">📁 THỦ TỤC 6 — LẬP MỚI / ĐIỀU CHỈNH QUY HOẠCH TỔNG MẶT BẰNG</div><p class="lead">Là thủ tục CHẤP THUẬN đối với dự án đáp ứng điều kiện về quy mô, tính chất và đã có quy hoạch cấp trên làm cơ sở — áp dụng cho dự án nhỏ, một chủ đầu tư.</p><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Lưu ý thuật ngữ bắt buộc:</strong> Ban hành văn bản CHẤP THUẬN quy hoạch tổng mặt bằng — KHÔNG sử dụng thuật ngữ "quyết định phê duyệt quy hoạch tổng mặt bằng". Không tổ chức thẩm định, phê duyệt đồ án như các loại quy hoạch khác.</div></div><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện — 5 bước</h2><div class="flow-phase">
-      <div class="flow-phase-title" style="background:var(--red)">📋 QUY TRÌNH CHẤP THUẬN QH TỔNG MẶT BẰNG</div>
-      <div class="flow-steps"><div class="flow-step">
-      <div class="step-num">1</div>
-      <div class="step-title">Lập hồ sơ QH tổng mặt bằng, lấy ý kiến cộng đồng nếu có</div>
-      
-      <div class="step-detail">Văn bản đề nghị; pháp lý đất đai/dự án; bản vẽ vị trí; phương án tổng mặt bằng; tài liệu tổng hợp ý kiến</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">2</div>
-      <div class="step-title">Nộp hồ sơ đề nghị chấp thuận</div>
-      
-      <div class="step-detail">Gửi UBND cấp xã</div>
-      <div class="step-time">⏱ —</div>
-    </div><div class="flow-step">
-      <div class="step-num">3</div>
-      <div class="step-title">Kiểm tra, lấy ý kiến chuyên ngành khi cần thiết</div>
-      <div class="step-org">Phòng Kinh tế / P.KT-HT-ĐT</div>
-      <div class="step-detail">Kiểm tra phù hợp quy hoạch cấp trên, chỉ tiêu, giao thông, đấu nối hạ tầng, PCCC, môi trường</div>
-      <div class="step-time">⏱ Trong thời hạn xử lý hồ sơ</div>
-    </div><div class="flow-step">
-      <div class="step-num">4</div>
-      <div class="step-title">Hoàn thiện hồ sơ theo yêu cầu hợp lệ</div>
-      <div class="step-org">Chủ đầu tư</div>
-      <div class="step-detail">Thời gian bổ sung không tính vào thời hạn xem xét nếu pháp luật quy định</div>
-      <div class="step-time">⏱ Theo yêu cầu</div>
-    </div><div class="flow-step">
-      <div class="step-num">5</div>
-      <div class="step-title">Chấp thuận QH tổng mặt bằng bằng văn bản</div>
-      <div class="step-org">Cấp có thẩm quyền phê duyệt QHCT hoặc cơ quan được phân cấp</div>
-      <div class="step-detail">Ban hành văn bản chấp thuận</div>
-      <div class="step-time">⏱ ≤ 15 ngày kể từ ngày nhận đủ hồ sơ hợp lệ</div>
-    </div></div>
-    </div><h2 class="sec-title"><span class="roman">2</span>Điều kiện áp dụng</h2><div class="cond-grid"><div class="cond-card red"><div class="cond-title red">📐 Quy mô & Tính chất</div><ul class="cond-list"><li>Dự án nhỏ, một chủ đầu tư.</li><li>Có quy hoạch phân khu hoặc quy hoạch chung/chuyên ngành làm cơ sở.</li><li>Đáp ứng ngưỡng diện tích theo quy định.</li></ul></div><div class="cond-card blue"><div class="cond-title blue">🏢 Chủ thể & Thẩm quyền</div><ul class="cond-list"><li>Chủ đầu tư hoặc cơ quan nhà nước được giao tổ chức lập.</li><li>Phòng Kinh tế cấp xã kiểm tra, tham mưu việc xem xét chấp thuận.</li><li>Cấp có thẩm quyền phê duyệt QHCT hoặc cơ quan được phân cấp, ủy quyền chấp thuận bằng văn bản.</li></ul></div></div><div class="alert succ"><span class="alert-icon">⏱️</span><div><strong>Thời hạn cố định theo pháp luật:</strong> Không quá 15 ngày kể từ ngày nhận đủ hồ sơ hợp lệ — không áp dụng "tiến độ rút gọn" khác với thời hạn pháp luật.</div></div></div><div id="tab7" class="tab-content"><div class="part-banner a" style="background:var(--lgreen);color:var(--green);border-left-color:var(--green)">📁 THỦ TỤC 7 — LẬP MỚI / ĐIỀU CHỈNH TỔNG THỂ QUY HOẠCH CHUNG XÃ</div><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Thẩm quyền đặc thù — đọc kỹ trước khi áp dụng:</strong> UBND cấp xã tổ chức lập trong phạm vi địa giới hành chính; nhưng việc PHÊ DUYỆT tại cấp xã chỉ thực hiện khi có quyết định phân cấp, ủy quyền của UBND Thành phố và cấp xã đáp ứng đầy đủ điều kiện theo quy định. Mặc định thẩm quyền phê duyệt là UBND Thành phố.</div></div><h2 class="sec-title"><span class="roman">1</span>Quy trình chung (áp dụng khung 11 bước như Thủ tục 1)</h2><p class="lead">Quy hoạch chung xã dùng chung khung quy trình 2 giai đoạn với QH phân khu đô thị (xem Thủ tục 1) — chuẩn bị (bước 1–5) → lập, thẩm định, phê duyệt, công bố (bước 6–11). Điểm khác biệt duy nhất nằm ở cơ quan thẩm định và thẩm quyền phê duyệt dưới đây.</p><h2 class="sec-title"><span class="roman">2</span>Thẩm quyền giải quyết — điểm khác biệt cốt lõi</h2><div class="auth-grid"><div class="auth-box primary"><div class="auth-title" style="color:var(--blue)">🏢 CƠ QUAN TỔ CHỨC LẬP</div><ul class="auth-list"><li>UBND cấp xã tổ chức lập; giao cơ quan, đơn vị trực thuộc thực hiện</li></ul></div><div class="auth-box secondary"><div class="auth-title" style="color:var(--teal)">🔍 THẨM ĐỊNH</div><ul class="auth-list"><li>Sở Quy hoạch - Kiến trúc hoặc cơ quan được giao theo quy định</li><li>Trừ trường hợp đã được phân cấp phù hợp</li></ul></div></div><div class="cond-card green"><div class="cond-title green">✅ PHÊ DUYỆT</div><ul class="cond-list"><li>Mặc định: UBND Thành phố.</li><li>UBND cấp xã chỉ phê duyệt khi được phân cấp, ủy quyền hợp pháp bằng văn bản cụ thể — phải kiểm tra văn bản phân cấp trước khi áp dụng quy trình cấp xã.</li></ul></div><h2 class="sec-title"><span class="roman">3</span>Red flag</h2><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Rủi ro thường gặp:</strong> Nhầm lẫn áp dụng quy trình phê duyệt cấp xã cho QH chung xã khi CHƯA có quyết định phân cấp, ủy quyền — dẫn đến quyết định phê duyệt vô hiệu về thẩm quyền. Luôn xác minh văn bản phân cấp của UBND Thành phố trước khi trình UBND xã ký quyết định.</div></div></div><div id="tab8" class="tab-content"><div class="part-banner a" style="background:var(--lslate);color:var(--slate);border-left-color:var(--slate)">📁 THỦ TỤC 8 — ĐIỀU CHỈNH CỤC BỘ QUY HOẠCH CHUNG XÃ</div><p class="lead">Phải xác định cấp phê duyệt đồ án gốc, phạm vi điều chỉnh và quyết định phân cấp, ủy quyền; trường hợp thuộc thẩm quyền UBND Thành phố thực hiện theo Quyết định số 01/2026/QĐ-UBND.</p><h2 class="sec-title"><span class="roman">1</span>Quy trình thực hiện (khung chung như Thủ tục 2)</h2><p class="lead">Áp dụng khung 7 bước điều chỉnh cục bộ như Thủ tục 2 (rà soát → xác định thẩm quyền → lập hồ sơ → lấy ý kiến → thẩm định → phê duyệt → cập nhật, công bố). Khác biệt cốt lõi: cơ sở pháp lý và thẩm quyền phê duyệt dưới đây.</p><h2 class="sec-title"><span class="roman">2</span>Thẩm quyền giải quyết</h2><div class="auth-grid"><div class="auth-box primary"><div class="auth-title" style="color:var(--blue)">🏢 CƠ QUAN TỔ CHỨC LẬP</div><ul class="auth-list"><li>UBND cấp xã hoặc cơ quan được giao theo thẩm quyền</li></ul></div><div class="auth-box secondary"><div class="auth-title" style="color:var(--teal)">🔍 THẨM ĐỊNH</div><ul class="auth-list"><li>Phòng Kinh tế hoặc P. Kinh tế, Hạ tầng và Đô thị cấp xã kiểm tra, tham mưu việc xem xét chấp thuận</li></ul></div></div><div class="cond-card slate"><div class="cond-title slate">✅ PHÊ DUYỆT</div><ul class="cond-list"><li>UBND cấp xã phê duyệt theo Quyết định số 01/2026/QĐ-UBND ngày 05/01/2026 (nếu thuộc thẩm quyền).</li><li>Trường hợp thuộc thẩm quyền UBND Thành phố → thực hiện theo Quyết định số 01/2026/QĐ-UBND (quy trình cấp Thành phố).</li></ul></div><h2 class="sec-title"><span class="roman">3</span>Red flag</h2><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Phải xác định trước 3 yếu tố:</strong> (1) Cấp phê duyệt đồ án gốc là cấp xã hay cấp Thành phố; (2) Phạm vi điều chỉnh trong 01 hay từ 02 đơn vị hành chính; (3) Có/không có quyết định phân cấp, ủy quyền — thiếu 1 trong 3 yếu tố này thì KHÔNG được tự ý áp dụng quy trình cấp xã.</div></div><div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Nguyên tắc loại trừ chung:</strong> Áp dụng đầy đủ nguyên tắc điều kiện điều chỉnh cục bộ như Thủ tục 2 — không hợp thức hóa thay đổi lớn về tính chất, ranh giới, cấu trúc không gian qua thủ tục điều chỉnh cục bộ.</div></div></div><div id="tab9" class="tab-content"><h2 class="sec-title"><span class="roman">1</span>Bảng kiểm hồ sơ trình thẩm định quy hoạch (Phụ lục 2 — Cẩm nang)</h2><p class="lead">Áp dụng chung cho hồ sơ trình thẩm định của cả 8 thủ tục (điều chỉnh nội dung theo từng loại đồ án cụ thể). Click vào ô ☐ để đánh dấu đã hoàn thành.</p><div class="cl-section">
+
+<h2 class="sec-title"><span class="roman">1</span>Phạm vi website — chỉ giữ nội dung cần cho cấp xã</h2>
+<div class="cond-grid">
+  <div class="cond-card gold"><div class="cond-title gold">✅ Giữ lại</div><ul class="cond-list">
+    <li>Quy hoạch chung xã: quản lý thực hiện, rà soát, điều chỉnh tổng thể khi cần.</li>
+    <li>Điều chỉnh cục bộ quy hoạch do cấp xã tổ chức lập trên địa bàn Gia Lai.</li>
+    <li>Quy hoạch chi tiết khu vực xây dựng và điều chỉnh cục bộ QHCT.</li>
+    <li>Quy hoạch tổng mặt bằng cho dự án đủ điều kiện.</li>
+    <li>Checklist hồ sơ, lấy ý kiến, thẩm định, phê duyệt, công bố, dữ liệu số và cắm mốc.</li>
+  </ul></div>
+  <div class="cond-card red"><div class="cond-title red">✂️ Đã lược bỏ khỏi menu chính</div><ul class="cond-list">
+    <li>Quy hoạch phân khu đô thị và nội dung thuần đô thị.</li>
+    <li>Thiết kế đô thị riêng — không phải trọng tâm vận hành thường xuyên của xã nông thôn.</li>
+    <li>Cơ chế đặc thù chỉ áp dụng cho TP.HCM.</li>
+  </ul></div>
+</div>
+
+<h2 class="sec-title"><span class="roman">2</span>Căn cứ pháp lý ưu tiên khi làm việc tại Vĩnh Thịnh</h2>
+<table class="data-table"><thead><tr><th>Nhóm</th><th>Văn bản / hồ sơ cần kiểm tra</th><th>Dùng để làm gì</th></tr></thead><tbody>
+<tr><td><strong>Luật</strong></td><td>Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15; Luật số 144/2025/QH15 sửa đổi, bổ sung</td><td>Khung pháp lý về loại quy hoạch, thẩm quyền, lập — thẩm định — phê duyệt — điều chỉnh.</td></tr>
+<tr><td><strong>Nghị định</strong></td><td>NĐ 145/2025/NĐ-CP; NĐ 178/2025/NĐ-CP; NĐ 34/2026/NĐ-CP</td><td>Phân định thẩm quyền chính quyền địa phương 2 cấp và quy định chi tiết về quy hoạch đô thị, nông thôn.</td></tr>
+<tr><td><strong>Thông tư</strong></td><td>TT 16/2025/TT-BXD; TT 43/2025/TT-BXD; TT 17/2025/TT-BXD</td><td>Hồ sơ, bản vẽ, mẫu biểu; định mức và quản lý chi phí lập quy hoạch.</td></tr>
+<tr><td><strong>Gia Lai</strong></td><td>QĐ 23/2025/QĐ-UBND ngày 25/9/2025, <strong>đã được sửa đổi bởi QĐ 23/2026/QĐ-UBND ngày 24/4/2026</strong></td><td>Trình tự điều chỉnh cục bộ đối với quy hoạch đã được UBND tỉnh phê duyệt do UBND cấp xã tổ chức lập.</td></tr>
+<tr><td><strong>Vĩnh Thịnh</strong></td><td>QĐ 748/QĐ-UBND ngày 12/11/2025</td><td>Hồ sơ gốc phê duyệt Quy hoạch chung xã Vĩnh Thịnh đến năm 2045 — phải ưu tiên đối chiếu khi xử lý hồ sơ trên địa bàn.</td></tr>
+</tbody></table>
+<div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Nguyên tắc nguồn:</strong> Cẩm nang Sở Quy hoạch – Kiến trúc TP.HCM (7/2026) chỉ dùng để tham khảo cấu trúc công việc. <strong>Không áp dụng Nghị quyết 260/2025/QH15 hoặc Quyết định 01/2026/QĐ-UBND TP.HCM cho hồ sơ tại Gia Lai.</strong> Khi có khác biệt, ưu tiên văn bản Trung ương đang hiệu lực, quy định của tỉnh Gia Lai và hồ sơ quy hoạch đã được phê duyệt tại Vĩnh Thịnh.</div></div>
+
+<h2 class="sec-title"><span class="roman">3</span>5 câu hỏi phải kiểm tra trước khi nhận một hồ sơ</h2>
+<div class="quick-grid">
+  <div class="quick-item"><b>01 · Loại quy hoạch?</b><span>QH chung xã, QHCT khu vực xây dựng, QH tổng mặt bằng hay điều chỉnh?</span></div>
+  <div class="quick-item"><b>02 · Hồ sơ gốc do ai phê duyệt?</b><span>Đây là chìa khóa xác định đúng thẩm quyền xử lý điều chỉnh.</span></div>
+  <div class="quick-item"><b>03 · Ranh giới nằm trong 1 xã?</b><span>Nếu liên quan từ 2 đơn vị hành chính trở lên phải kiểm tra lại cấp tổ chức lập/thẩm quyền.</span></div>
+  <div class="quick-item"><b>04 · Có phù hợp QH cấp trên?</b><span>Đối chiếu chức năng đất, chỉ tiêu, giao thông, hạ tầng và quy chuẩn.</span></div>
+  <div class="quick-item"><b>05 · Có văn bản phân cấp/ủy quyền?</b><span>Không suy đoán thẩm quyền; phải kiểm tra văn bản còn hiệu lực tại thời điểm xử lý.</span></div>
+</div>
+<div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Không dùng “điều chỉnh cục bộ” để hợp thức hóa thay đổi lớn</strong> về tính chất, chức năng chính, ranh giới, cấu trúc giao thông chính hoặc chỉ tiêu làm quá tải hạ tầng. Trường hợp đó phải chuyển sang điều chỉnh tổng thể hoặc báo cáo cấp có thẩm quyền.</div></div>
+
+<h2 class="sec-title"><span class="roman">4</span>Sau phê duyệt — việc xã phải quản lý đến cùng</h2>
+<div class="cond-grid">
+  <div class="cond-card gold"><div class="cond-title gold">📢 Công bố ≤ 15 ngày</div><ul class="cond-list"><li>Quyết định phê duyệt, bản vẽ chính, thuyết minh tóm tắt, quy định quản lý.</li><li>Phạm vi ranh giới, chỉ tiêu chủ yếu và đầu mối cung cấp thông tin.</li></ul></div>
+  <div class="cond-card blue"><div class="cond-title blue">🗂️ Hồ sơ giấy + dữ liệu số</div><ul class="cond-list"><li>Lưu bản gốc quyết định, thuyết minh, bản vẽ, báo cáo thẩm định/tiếp thu.</li><li>Lưu PDF; CAD/GIS nếu có; ranh giới, chỉ tiêu và dữ liệu mốc giới phải thống nhất với bản được duyệt.</li></ul></div>
+</div>
+</div><div id="tab3" class="tab-content">
+<div class="part-banner a">🏡 QUY HOẠCH CHI TIẾT KHU VỰC XÂY DỰNG — TRỌNG TÂM 1/500 Ở XÃ</div>
+<p class="lead">Đây là nhóm thủ tục có tính thực hành cao tại Vĩnh Thịnh, vì trang quy hoạch chính thức của xã đang công bố các đồ án 1/500 như <strong>khu thể dục thể thao xã</strong> và <strong>nhà văn hóa thôn Vĩnh Định</strong>. QHCT phải bám QH chung xã và quy hoạch cấp trên làm cơ sở.</p>
+<h2 class="sec-title"><span class="roman">1</span>Quy trình 9 bước</h2>
+<div class="flow-phase"><div class="flow-phase-title">📌 QHCT KHU VỰC XÂY DỰNG</div><div class="flow-steps"><div class="flow-step"><div class="step-num">1</div><div class="step-title">Báo cáo đề xuất / rà soát</div><div class="step-org">UBND xã / đơn vị được giao</div><div class="step-detail">Xác định nhu cầu, phạm vi, mục tiêu, căn cứ QH chung và pháp lý đất/dự án.</div><div class="step-time">⏱ Chuẩn bị</div></div><div class="flow-step"><div class="step-num">2</div><div class="step-title">Kế hoạch · kinh phí</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Kiểm tra phù hợp QH chung/cấp trên; bố trí kinh phí nếu dùng ngân sách.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">3</div><div class="step-title">Đề cương · dự toán · tư vấn</div><div class="step-org">Đơn vị được giao</div><div class="step-detail">Xác định sản phẩm, chi phí; lựa chọn tư vấn theo quy định.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">4</div><div class="step-title">Lập hồ sơ QHCT</div><div class="step-org">Tư vấn</div><div class="step-detail">Bản đồ sử dụng đất, không gian kiến trúc cảnh quan, giao thông, hạ tầng, mốc giới, quy định quản lý.</div><div class="step-time">⏱ Theo NĐ 178/2025</div></div><div class="flow-step"><div class="step-num">5</div><div class="step-title">Lấy ý kiến</div><div class="step-org">UBND xã / Phòng Kinh tế</div><div class="step-detail">Cộng đồng dân cư, cơ quan chuyên môn và đối tượng chịu tác động.</div><div class="step-time">⏱ Cộng đồng 20–30 ngày</div></div><div class="flow-step"><div class="step-num">6</div><div class="step-title">Tiếp thu · hoàn thiện</div><div class="step-org">Tư vấn</div><div class="step-detail">Báo cáo giải trình và hồ sơ chỉnh sửa.</div><div class="step-time">⏱ Theo hồ sơ</div></div><div class="flow-step"><div class="step-num">7</div><div class="step-title">Thẩm định</div><div class="step-org">Phòng Kinh tế / cơ quan có thẩm quyền</div><div class="step-detail">Kiểm tra phù hợp QH chung, quy chuẩn, chỉ tiêu, hạ tầng và pháp lý.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">8</div><div class="step-title">Phê duyệt</div><div class="step-org">Cấp có thẩm quyền</div><div class="step-detail">Xác định đúng thẩm quyền trước khi trình ký.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">9</div><div class="step-title">Công bố · quản lý</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Lưu trữ, dữ liệu số, cung cấp thông tin, cắm mốc và quản lý xây dựng theo QH.</div><div class="step-time">⏱ Công bố ≤ 15 ngày</div></div></div></div>
+<h2 class="sec-title"><span class="roman">2</span>Thành phần kỹ thuật cần khóa trước khi trình</h2>
+<table class="data-table"><thead><tr><th>Nhóm</th><th>Nội dung tối thiểu</th></tr></thead><tbody>
+<tr><td>Pháp lý nền</td><td>QH chung/cấp trên; ranh khu đất; pháp lý đất đai/dự án; văn bản giao nhiệm vụ/chủ trương khi pháp luật yêu cầu.</td></tr>
+<tr><td>Bản vẽ</td><td>Tổng mặt bằng sử dụng đất; kiến trúc cảnh quan; giao thông, chỉ giới; hạ tầng kỹ thuật; mốc giới.</td></tr>
+<tr><td>Thuyết minh</td><td>Quy mô, tính chất, chỉ tiêu, dân số/người sử dụng, hạ tầng, môi trường, tổ chức thực hiện.</td></tr>
+<tr><td>Ý kiến</td><td>Biên bản/tài liệu lấy ý kiến + báo cáo tiếp thu, giải trình.</td></tr>
+<tr><td>Dữ liệu số</td><td>PDF và CAD/GIS nếu có; bảng chỉ tiêu, ranh giới, dữ liệu mốc phải thống nhất bản được duyệt.</td></tr>
+</tbody></table>
+</div><div id="tab4" class="tab-content">
+<div class="part-banner a">🛠️ ĐIỀU CHỈNH CỤC BỘ QHCT KHU VỰC XÂY DỰNG</div>
+<p class="lead">Chỉ dùng khi nội dung điều chỉnh còn nằm trong giới hạn cho phép và không làm thay đổi bản chất đồ án. Với hồ sơ Vĩnh Thịnh, phải đối chiếu đồng thời <strong>QH chung xã 2045</strong>, hồ sơ QHCT gốc và quy định Gia Lai hiện hành.</p>
+<h2 class="sec-title"><span class="roman">1</span>Quy trình 9 bước</h2>
+<div class="flow-phase"><div class="flow-phase-title">📌 ĐIỀU CHỈNH QHCT — KIỂM SOÁT NHƯ HỒ SƠ QHCT</div><div class="flow-steps"><div class="flow-step"><div class="step-num">1</div><div class="step-title">Báo cáo đề xuất / rà soát</div><div class="step-org">UBND xã / đơn vị được giao</div><div class="step-detail">Xác định nhu cầu, phạm vi, mục tiêu, căn cứ QH chung và pháp lý đất/dự án.</div><div class="step-time">⏱ Chuẩn bị</div></div><div class="flow-step"><div class="step-num">2</div><div class="step-title">Kế hoạch · kinh phí</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Kiểm tra phù hợp QH chung/cấp trên; bố trí kinh phí nếu dùng ngân sách.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">3</div><div class="step-title">Đề cương · dự toán · tư vấn</div><div class="step-org">Đơn vị được giao</div><div class="step-detail">Xác định sản phẩm, chi phí; lựa chọn tư vấn theo quy định.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">4</div><div class="step-title">Lập hồ sơ QHCT</div><div class="step-org">Tư vấn</div><div class="step-detail">Bản đồ sử dụng đất, không gian kiến trúc cảnh quan, giao thông, hạ tầng, mốc giới, quy định quản lý.</div><div class="step-time">⏱ Theo NĐ 178/2025</div></div><div class="flow-step"><div class="step-num">5</div><div class="step-title">Lấy ý kiến</div><div class="step-org">UBND xã / Phòng Kinh tế</div><div class="step-detail">Cộng đồng dân cư, cơ quan chuyên môn và đối tượng chịu tác động.</div><div class="step-time">⏱ Cộng đồng 20–30 ngày</div></div><div class="flow-step"><div class="step-num">6</div><div class="step-title">Tiếp thu · hoàn thiện</div><div class="step-org">Tư vấn</div><div class="step-detail">Báo cáo giải trình và hồ sơ chỉnh sửa.</div><div class="step-time">⏱ Theo hồ sơ</div></div><div class="flow-step"><div class="step-num">7</div><div class="step-title">Thẩm định</div><div class="step-org">Phòng Kinh tế / cơ quan có thẩm quyền</div><div class="step-detail">Kiểm tra phù hợp QH chung, quy chuẩn, chỉ tiêu, hạ tầng và pháp lý.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">8</div><div class="step-title">Phê duyệt</div><div class="step-org">Cấp có thẩm quyền</div><div class="step-detail">Xác định đúng thẩm quyền trước khi trình ký.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">9</div><div class="step-title">Công bố · quản lý</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Lưu trữ, dữ liệu số, cung cấp thông tin, cắm mốc và quản lý xây dựng theo QH.</div><div class="step-time">⏱ Công bố ≤ 15 ngày</div></div></div></div>
+<div class="alert danger"><span class="alert-icon">⛔</span><div><strong>Điểm dừng bắt buộc:</strong> nếu điều chỉnh làm thay đổi cơ bản chức năng, ranh giới, chỉ tiêu khung hoặc gây quá tải hạ tầng thì không tiếp tục theo thủ tục cục bộ.</div></div>
+</div><div id="tab6" class="tab-content">
+<div class="part-banner a">📐 QUY HOẠCH TỔNG MẶT BẰNG — DỰ ÁN QUY MÔ PHÙ HỢP</div>
+<p class="lead">Dùng cho dự án đáp ứng điều kiện về quy mô, tính chất và đã có quy hoạch cấp trên làm cơ sở. Đây là thủ tục <strong>chấp thuận bằng văn bản</strong>; trước khi áp dụng tại Vĩnh Thịnh phải kiểm tra đúng thẩm quyền theo quy định đang hiệu lực của Gia Lai.</p>
+<div class="flow-phase"><div class="flow-phase-title">📋 QUY TRÌNH KIỂM SOÁT</div><div class="flow-steps">
+<div class="flow-step"><div class="step-num">1</div><div class="step-title">Lập hồ sơ</div><div class="step-org">Chủ đầu tư / đơn vị được giao</div><div class="step-detail">Văn bản đề nghị, pháp lý đất/dự án, vị trí, phương án tổng mặt bằng, ý kiến cộng đồng nếu có.</div></div>
+<div class="flow-step"><div class="step-num">2</div><div class="step-title">Nộp UBND xã</div><div class="step-org">Bộ phận tiếp nhận</div><div class="step-detail">Kiểm tra thành phần và chuyển cơ quan chuyên môn.</div></div>
+<div class="flow-step"><div class="step-num">3</div><div class="step-title">Kiểm tra chuyên môn</div><div class="step-org">Phòng Kinh tế</div><div class="step-detail">QH cấp trên, chỉ tiêu, giao thông, đấu nối hạ tầng, PCCC, môi trường.</div></div>
+<div class="flow-step"><div class="step-num">4</div><div class="step-title">Hoàn thiện</div><div class="step-org">Chủ đầu tư</div><div class="step-detail">Bổ sung/chỉnh sửa theo yêu cầu hợp lệ.</div></div>
+<div class="flow-step"><div class="step-num">5</div><div class="step-title">Chấp thuận bằng văn bản</div><div class="step-org">Cấp có thẩm quyền</div><div class="step-detail">Không dùng thuật ngữ “quyết định phê duyệt quy hoạch tổng mặt bằng”.</div><div class="step-time">⏱ Khung tham khảo: ≤ 15 ngày từ hồ sơ hợp lệ</div></div>
+</div></div>
+</div><div id="tab7" class="tab-content">
+<div class="part-banner a">🌾 QUY HOẠCH CHUNG XÃ VĨNH THỊNH — QUẢN LÝ &amp; TRIỂN KHAI ĐẾN NĂM 2045</div>
+<div class="alert succ"><span class="alert-icon">✅</span><div><strong>Hiện trạng pháp lý:</strong> Xã Vĩnh Thịnh đã có Quy hoạch chung đến năm 2045, phê duyệt theo <strong>QĐ 748/QĐ-UBND ngày 12/11/2025</strong>. Vì vậy công việc thường xuyên của xã là quản lý thực hiện, cung cấp thông tin, kiểm soát dự án/QHCT phù hợp quy hoạch chung và chỉ lập điều chỉnh khi có căn cứ.</div></div>
+<h2 class="sec-title"><span class="roman">1</span>Khung quy trình khi phải lập mới / điều chỉnh tổng thể</h2>
+<div class="flow-phase"><div class="flow-phase-title">📌 11 BƯỚC — QUY HOẠCH CHUNG XÃ</div><div class="flow-steps"><div class="flow-step"><div class="step-num">1</div><div class="step-title">Xác định căn cứ / sự cần thiết</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Đối với lập mới: báo cáo xác định sự cần thiết; đối với điều chỉnh: báo cáo rà soát.</div><div class="step-time">⏱ Theo kế hoạch</div></div><div class="flow-step"><div class="step-num">2</div><div class="step-title">Rà soát điều kiện</div><div class="step-org">Phòng Kinh tế / đơn vị được giao</div><div class="step-detail">Đối chiếu QH cấp trên, hiện trạng, ranh giới, hạ tầng và thẩm quyền.</div><div class="step-time">⏱ Theo quy mô</div></div><div class="flow-step"><div class="step-num">3</div><div class="step-title">Kế hoạch · danh mục · vốn</div><div class="step-org">UBND xã</div><div class="step-detail">Xác lập kế hoạch triển khai, nguồn kinh phí và mốc công việc.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">4</div><div class="step-title">Đề cương · dự toán</div><div class="step-org">Phòng Kinh tế</div><div class="step-detail">Lập/thẩm định đề cương, dự toán; xác định sản phẩm đầu ra.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">5</div><div class="step-title">Lựa chọn tư vấn</div><div class="step-org">UBND xã / đơn vị được giao</div><div class="step-detail">Giao nhiệm vụ hoặc lựa chọn tư vấn theo pháp luật đấu thầu, tài chính.</div><div class="step-time">⏱ Theo quy định</div></div><div class="flow-step"><div class="step-num">6</div><div class="step-title">Lập đồ án</div><div class="step-org">Tư vấn / đơn vị được giao</div><div class="step-detail">Thuyết minh, bản vẽ, quy định quản lý, dữ liệu số.</div><div class="step-time">⏱ Theo NĐ 178/2025</div></div><div class="flow-step"><div class="step-num">7</div><div class="step-title">Lấy ý kiến</div><div class="step-org">UBND xã chủ trì</div><div class="step-detail">Cơ quan, tổ chức, chuyên gia, cộng đồng dân cư; tổng hợp đầy đủ ý kiến.</div><div class="step-time">⏱ Cộng đồng 20–30 ngày</div></div><div class="flow-step"><div class="step-num">8</div><div class="step-title">Tiếp thu · hoàn thiện</div><div class="step-org">Tư vấn + Phòng Kinh tế</div><div class="step-detail">Báo cáo tiếp thu, giải trình và bộ hồ sơ chỉnh sửa.</div><div class="step-time">⏱ Theo hồ sơ</div></div><div class="flow-step"><div class="step-num">9</div><div class="step-title">Thẩm định</div><div class="step-org">Cơ quan có thẩm quyền</div><div class="step-detail">Kiểm tra pháp lý, QH cấp trên, chỉ tiêu, hạ tầng, ý kiến và hồ sơ số.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">10</div><div class="step-title">Phê duyệt</div><div class="step-org">Cấp có thẩm quyền</div><div class="step-detail">Chỉ trình ký sau khi xác định đúng thẩm quyền tại thời điểm xử lý.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">11</div><div class="step-title">Công bố · dữ liệu · mốc</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Đóng dấu, công bố, lưu trữ, cập nhật dữ liệu; tổ chức cắm mốc khi thuộc trường hợp phải cắm.</div><div class="step-time">⏱ Công bố ≤ 15 ngày</div></div></div></div>
+<h2 class="sec-title"><span class="roman">2</span>Bộ kiểm soát chuyên môn tại Phòng Kinh tế</h2>
+<table class="data-table"><thead><tr><th>Nhóm kiểm tra</th><th>Nội dung trọng tâm</th></tr></thead><tbody>
+<tr><td>Ranh giới &amp; pháp lý</td><td>Đúng địa giới; đúng hồ sơ gốc; đúng cấp phê duyệt; đúng văn bản phân cấp/ủy quyền nếu có.</td></tr>
+<tr><td>Sử dụng đất</td><td>Cơ cấu, chức năng, chỉ tiêu; tương thích quy hoạch cấp trên và nhu cầu phát triển nông thôn.</td></tr>
+<tr><td>Hạ tầng xã hội</td><td>Trụ sở, giáo dục, y tế, văn hóa, thể thao, thương mại, không gian công cộng.</td></tr>
+<tr><td>Hạ tầng kỹ thuật</td><td>Giao thông, cấp nước, thoát nước, điện, chiếu sáng, thông tin, chất thải, PCCC; đánh giá khả năng tiếp nhận của hạ tầng hiện hữu.</td></tr>
+<tr><td>Dữ liệu &amp; quản lý</td><td>Quy định quản lý rõ; bản giấy và dữ liệu số thống nhất; có phương án công bố, cung cấp thông tin và cắm mốc.</td></tr>
+</tbody></table>
+<div class="alert info"><span class="alert-icon">💡</span><div><strong>Thực hành tại Vĩnh Thịnh:</strong> trước khi đề xuất một QHCT 1/500 hoặc dự án, đối chiếu ngay với QH chung 2045 và bản đồ/bảng chỉ tiêu đã phê duyệt. Đây là lớp kiểm soát đầu tiên để tránh làm hồ sơ sai hướng.</div></div>
+</div><div id="tab8" class="tab-content">
+<div class="part-banner a">🧭 ĐIỀU CHỈNH CỤC BỘ QUY HOẠCH — ÁP DỤNG TẠI GIA LAI</div>
+<div class="alert warn"><span class="alert-icon">⚖️</span><div><strong>Căn cứ địa phương phải dùng:</strong> <strong>QĐ 23/2025/QĐ-UBND tỉnh Gia Lai ngày 25/9/2025</strong> về trình tự điều chỉnh cục bộ đối với quy hoạch đã được UBND tỉnh phê duyệt do UBND cấp xã tổ chức lập, <strong>được sửa đổi, bổ sung bởi QĐ 23/2026/QĐ-UBND ngày 24/4/2026</strong>. Không sử dụng QĐ 01/2026/QĐ-UBND của TP.HCM cho hồ sơ Vĩnh Thịnh.</div></div>
+<h2 class="sec-title"><span class="roman">1</span>Quy trình kiểm soát 7 bước</h2>
+<div class="flow-phase"><div class="flow-phase-title">📌 ĐIỀU CHỈNH CỤC BỘ — GIA LAI</div><div class="flow-steps"><div class="flow-step"><div class="step-num">1</div><div class="step-title">Lập báo cáo rà soát</div><div class="step-org">UBND xã / đơn vị được giao</div><div class="step-detail">Rà đồ án gốc, cấp phê duyệt, ranh giới và điều kiện điều chỉnh cục bộ.</div><div class="step-time">⏱ Kiểm soát hồ sơ</div></div><div class="flow-step"><div class="step-num">2</div><div class="step-title">Xác định thẩm quyền</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Kiểm tra hồ sơ gốc, QĐ 23/2025 và QĐ 23/2026 của Gia Lai; chuyển đúng cấp nếu vượt thẩm quyền.</div><div class="step-time">⏱ Trước khi triển khai</div></div><div class="flow-step"><div class="step-num">3</div><div class="step-title">Lập hồ sơ điều chỉnh</div><div class="step-org">Tư vấn / đơn vị được giao</div><div class="step-detail">Thuyết minh, bản vẽ trước–sau, chỉ tiêu, tác động hạ tầng và pháp lý liên quan.</div><div class="step-time">⏱ Theo quy mô</div></div><div class="flow-step"><div class="step-num">4</div><div class="step-title">Lấy ý kiến</div><div class="step-org">UBND xã</div><div class="step-detail">Lấy ý kiến đối tượng chịu tác động, cộng đồng và cơ quan liên quan; lập báo cáo tiếp thu.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">5</div><div class="step-title">Thẩm định</div><div class="step-org">Cơ quan chuyên môn / Hội đồng nếu có</div><div class="step-detail">Kiểm tra điều kiện điều chỉnh cục bộ, hạ tầng, chỉ tiêu, hồ sơ và ý kiến.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">6</div><div class="step-title">Phê duyệt</div><div class="step-org">Cấp có thẩm quyền</div><div class="step-detail">Ban hành quyết định khi đủ điều kiện và đúng thẩm quyền.</div><div class="step-time">⏱ Theo pháp luật</div></div><div class="flow-step"><div class="step-num">7</div><div class="step-title">Cập nhật · công bố</div><div class="step-org">UBND xã · Phòng Kinh tế</div><div class="step-detail">Đồng bộ hồ sơ gốc, bản vẽ, quy định quản lý và dữ liệu; công bố công khai.</div><div class="step-time">⏱ Công bố ≤ 15 ngày</div></div></div></div>
+<h2 class="sec-title"><span class="roman">2</span>Red flag — khi nào không được đi cục bộ</h2>
+<div class="alert danger"><span class="alert-icon">⛔</span><div>Nếu đề xuất làm thay đổi <strong>tính chất, chức năng chính, quy mô ranh giới, cấu trúc giao thông chính</strong>, làm chỉ tiêu dân số/hạ tầng vượt khả năng đáp ứng hoặc không còn phù hợp quy hoạch cấp trên thì phải chuyển sang <strong>điều chỉnh tổng thể hoặc báo cáo cấp có thẩm quyền</strong>.</div></div>
+<div class="local-actions"><a class="local-link" href="https://vbpl.vn/gialai/Pages/vbpq-thuoctinh.aspx?ItemID=182417" target="_blank" rel="noopener">↗ QĐ 23/2025/QĐ-UBND trên CSDL VBPL</a></div>
+</div><div id="tab9" class="tab-content"><h2 class="sec-title"><span class="roman">1</span>Bảng kiểm hồ sơ trình thẩm định quy hoạch (Phụ lục 2 — Cẩm nang)</h2><p class="lead">Áp dụng chung cho hồ sơ trình thẩm định của cả 8 thủ tục (điều chỉnh nội dung theo từng loại đồ án cụ thể). Click vào ô ☐ để đánh dấu đã hoàn thành.</p><div class="cl-section">
       <div class="cl-section-header" style="background:var(--blue)"><span>📄 BẢNG KIỂM HỒ SƠ TRÌNH THẨM ĐỊNH (12 MỤC)</span><span class="badge badge-red">BẮT BUỘC</span></div>
       <div class="cl-item">
       <div class="cl-cell cl-num">1</div>
@@ -728,7 +504,7 @@ table.legal-table td,table.data-table td{color:#252525!important;border-bottom-c
       <div class="cl-cell cl-ref"></div>
       <div class="cl-cell cl-chk" onclick="toggleCheck(this)">☐</div>
     </div>
-    </div><div class="alert danger"><span class="alert-icon">🔎</span><div><strong>Missing data — cần bổ sung:</strong> Cẩm nang KHÔNG chứa mẫu biểu tờ trình/quyết định dạng field thực tế — chỉ có outline nội dung (Phụ lục 1, 3). Các Mẫu số 05–08 dưới đây được tra cứu trực tiếp từ Phụ lục III, Thông tư 43/2025/TT-BXD (bổ sung cho TT 16/2025/TT-BXD) — đây là mẫu chính thức, đã ban hành ngày 09/12/2025.</div></div><h2 class="sec-title"><span class="roman">2</span>Mẫu biểu chính thức — Phụ lục III, Thông tư 43/2025/TT-BXD</h2><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Phạm vi áp dụng mẫu:</strong> Thông tư 43/2025/TT-BXD ban hành 8 mẫu: Mẫu 01–04 (Tờ trình/Báo cáo thẩm định/Tờ trình phê duyệt/Quyết định phê duyệt NHIỆM VỤ quy hoạch) và Mẫu 05–08 (tương ứng cho QUY HOẠCH). Tại TP.HCM, QH phân khu và QHCT đô thị/nông thôn được MIỄN thủ tục nhiệm vụ quy hoạch (NQ 260/2025/QH15) → chỉ dùng Mẫu 05–08 cho 8 thủ tục trong Cẩm nang này. Mẫu 01–04 chỉ tham khảo nếu phát sinh trường hợp phải lập nhiệm vụ quy hoạch riêng (ví dụ theo yêu cầu cấp trên).</div></div><table class="data-table"><thead><tr><th>Mẫu số</th><th>Tên gọi</th><th>Áp dụng cho bước nào trong quy trình</th></tr></thead><tbody><tr><td>01</td><td>Tờ trình thẩm định nhiệm vụ quy hoạch</td><td>Không áp dụng tại TP.HCM cho QHPK/QHCT (miễn theo NQ 260/2025) — tham khảo nếu có yêu cầu riêng</td></tr><tr><td>02</td><td>Báo cáo kết quả thẩm định nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td>03</td><td>Tờ trình phê duyệt nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td>04</td><td>Quyết định phê duyệt nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td><b>05</b></td><td><b>Tờ trình thẩm định quy hoạch đô thị và nông thôn</b></td><td>Bước "Thẩm định" — cả 8 thủ tục (trình Phòng Kinh tế/Hội đồng thẩm định)</td></tr><tr><td><b>06</b></td><td><b>Báo cáo kết quả thẩm định quy hoạch đô thị và nông thôn</b></td><td>Sản phẩm đầu ra của bước thẩm định — do Phòng Kinh tế/Hội đồng thẩm định ban hành</td></tr><tr><td><b>07</b></td><td><b>Tờ trình phê duyệt quy hoạch đô thị và nông thôn</b></td><td>Bước "Phê duyệt" — trình UBND cấp xã (hoặc cấp có thẩm quyền)</td></tr><tr><td><b>08</b></td><td><b>Quyết định phê duyệt quy hoạch đô thị và nông thôn</b></td><td>Sản phẩm đầu ra cuối cùng — do UBND cấp xã/cấp có thẩm quyền ký ban hành</td></tr></tbody></table><div class="form-doc" id="form-doc-05">
+    </div><div class="alert danger"><span class="alert-icon">🔎</span><div><strong>Missing data — cần bổ sung:</strong> Cẩm nang KHÔNG chứa mẫu biểu tờ trình/quyết định dạng field thực tế — chỉ có outline nội dung (Phụ lục 1, 3). Các Mẫu số 05–08 dưới đây được tra cứu trực tiếp từ Phụ lục III, Thông tư 43/2025/TT-BXD (bổ sung cho TT 16/2025/TT-BXD) — đây là mẫu chính thức, đã ban hành ngày 09/12/2025.</div></div><h2 class="sec-title"><span class="roman">2</span>Mẫu biểu chính thức — Phụ lục III, Thông tư 43/2025/TT-BXD</h2><div class="alert info"><span class="alert-icon">ℹ️</span><div><strong>Phạm vi áp dụng mẫu:</strong> Thông tư 43/2025/TT-BXD ban hành 8 mẫu: Mẫu 01–04 (Tờ trình/Báo cáo thẩm định/Tờ trình phê duyệt/Quyết định phê duyệt NHIỆM VỤ quy hoạch) và Mẫu 05–08 (tương ứng cho QUY HOẠCH). Mẫu 05–08 dùng cho hồ sơ thẩm định/phê duyệt QUY HOẠCH. Mẫu 01–04 chỉ sử dụng khi pháp luật hiện hành yêu cầu lập, thẩm định, phê duyệt NHIỆM VỤ quy hoạch đối với trường hợp cụ thể. Luôn kiểm tra quy định đang hiệu lực trước khi đóng gói hồ sơ.</div></div><table class="data-table"><thead><tr><th>Mẫu số</th><th>Tên gọi</th><th>Áp dụng cho bước nào trong quy trình</th></tr></thead><tbody><tr><td>01</td><td>Tờ trình thẩm định nhiệm vụ quy hoạch</td><td>Chỉ áp dụng khi pháp luật hiện hành yêu cầu thực hiện thủ tục nhiệm vụ quy hoạch</td></tr><tr><td>02</td><td>Báo cáo kết quả thẩm định nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td>03</td><td>Tờ trình phê duyệt nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td>04</td><td>Quyết định phê duyệt nhiệm vụ quy hoạch</td><td>Như trên</td></tr><tr><td><b>05</b></td><td><b>Tờ trình thẩm định quy hoạch đô thị và nông thôn</b></td><td>Bước "Thẩm định" — cả 8 thủ tục (trình Phòng Kinh tế/Hội đồng thẩm định)</td></tr><tr><td><b>06</b></td><td><b>Báo cáo kết quả thẩm định quy hoạch đô thị và nông thôn</b></td><td>Sản phẩm đầu ra của bước thẩm định — do Phòng Kinh tế/Hội đồng thẩm định ban hành</td></tr><tr><td><b>07</b></td><td><b>Tờ trình phê duyệt quy hoạch đô thị và nông thôn</b></td><td>Bước "Phê duyệt" — trình UBND cấp xã (hoặc cấp có thẩm quyền)</td></tr><tr><td><b>08</b></td><td><b>Quyết định phê duyệt quy hoạch đô thị và nông thôn</b></td><td>Sản phẩm đầu ra cuối cùng — do UBND cấp xã/cấp có thẩm quyền ký ban hành</td></tr></tbody></table><div class="form-doc" id="form-doc-05">
       <div class="fd-head">
         <div>TÊN CQ, TC CHỦ QUẢN<br>TÊN CƠ QUAN, TỔ CHỨC BAN HÀNH<br><span class="fd-fill">Số: …/TTr-…[1]…</span></div>
         <div>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM<br>Độc lập - Tự do - Hạnh phúc<br><span class="fd-fill">…[3]…, ngày … tháng … năm …</span></div>
@@ -857,7 +633,7 @@ table.legal-table td,table.data-table td{color:#252525!important;border-bottom-c
       <div id="md-out-08" class="md-render"></div>
       <div class="fd-note">Ghi chú: [1] Chữ viết tắt tên cơ quan ban hành văn bản &nbsp;|&nbsp; [2] Tên gọi rõ ràng, chính xác của quy hoạch, phù hợp Nhiệm vụ quy hoạch được phê duyệt &nbsp;|&nbsp; [3] Theo quy định về công tác văn thư hiện hành. — Nguồn: Phụ lục III, Thông tư 43/2025/TT-BXD (09/12/2025).</div>
       <button class="qh-export-btn" onclick="exportWord('form-doc-08', 'Mau_08_QD-PD')">📄 Xuất file Word (.doc)</button>
-    </div><h2 class="sec-title"><span class="roman">3</span>Cấu trúc báo cáo rà soát quy hoạch (Phụ lục 1 — Cẩm nang, không phải mẫu chính thức TT16/43)</h2><div class="alert warn"><span class="alert-icon">📝</span><div><strong>Ghi chú:</strong> Nội dung dưới đây là OUTLINE cấu trúc báo cáo theo Cẩm nang hướng dẫn của Sở QH-KT TP.HCM, KHÔNG phải mẫu biểu có số hiệu chính thức của Bộ Xây dựng — dùng làm khung soạn thảo, không dùng thay thế Mẫu 05–08 khi trình cơ quan có thẩm quyền.</div></div><ol class="plain"><li>Thông tin chung về khu vực lập quy hoạch</li><li>Căn cứ pháp lý và căn cứ quy hoạch cấp trên</li><li>Hiện trạng sử dụng đất, dân cư, kiến trúc cảnh quan, hạ tầng kỹ thuật, hạ tầng xã hội</li><li>Sự cần thiết lập mới/điều chỉnh quy hoạch</li><li>Đánh giá điều kiện điều chỉnh tổng thể hoặc điều chỉnh cục bộ</li><li>Đề xuất phạm vi, tính chất, mục tiêu, chỉ tiêu chính</li><li>Đánh giá sơ bộ tác động và khả năng đáp ứng hạ tầng</li><li>Đề xuất danh mục dự án quy hoạch, nguồn kinh phí, tiến độ thực hiện</li><li>Kiến nghị cơ quan tổ chức lập, thẩm định, phê duyệt</li></ol><h2 class="sec-title"><span class="roman">4</span>Cấu trúc Báo cáo thẩm định (Phụ lục 3 — Cẩm nang)</h2><ol class="plain"><li>Thông tin hồ sơ trình thẩm định</li><li>Cơ sở pháp lý và thẩm quyền</li><li>Nhận xét về sự phù hợp với quy hoạch cấp trên</li><li>Nhận xét về ranh giới, quy mô, tính chất, chức năng</li><li>Nhận xét về chỉ tiêu quy hoạch, sử dụng đất, dân số, hạ tầng xã hội</li><li>Nhận xét về hạ tầng kỹ thuật, giao thông, môi trường</li><li>Kết quả lấy ý kiến và tiếp thu, giải trình</li><li>Các nội dung cần chỉnh sửa, bổ sung</li><li>Kết luận thẩm định và kiến nghị phê duyệt hoặc chưa phê duyệt</li></ol><h2 class="sec-title"><span class="roman">5</span>Next steps — hoàn thiện bộ mẫu biểu</h2><div class="alert info"><span class="alert-icon">➡️</span><div><strong>Khuyến nghị bổ sung:</strong> (1) Đối chiếu Mẫu 05–08 với Phụ lục I (ký hiệu bản vẽ) và Phụ lục II (CSDL quy hoạch) của TT 16/2025/TT-BXD khi đóng gói hồ sơ trình; (2) Nếu phát sinh trường hợp phải lập nhiệm vụ quy hoạch (ngoài phạm vi miễn trừ NQ 260/2025), bổ sung Mẫu 01–04 vào bộ hồ sơ; (3) Tham khảo thêm Quyết định 01/2026/QĐ-UBND để lấy mẫu biểu riêng cho điều chỉnh cục bộ thuộc thẩm quyền UBND Thành phố (Thủ tục 8, trường hợp vượt thẩm quyền xã).</div></div></div><div id="tab10" class="tab-content"><h2 class="sec-title"><span class="roman">1</span>Tổng quan — Cơ sở dữ liệu quốc gia về hoạt động xây dựng: dữ liệu quy hoạch đô thị & nông thôn</h2><p class="lead">Thông tư 39/2026/TT-BXD (26/06/2026) hướng dẫn chi tiết nội dung nhập, chuẩn hóa, cập nhật dữ liệu vào Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng. Phụ lục I quy định trường dữ liệu cho 4 thủ tục quy hoạch — tương ứng trực tiếp với các bước Thẩm định/Phê duyệt trong 8 thủ tục tại các tab TT1–TT8.</p><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Fact vs. tổng hợp:</strong> Danh mục tên trường dữ liệu dưới đây được tổng hợp từ nội dung Thông tư 39/2026/TT-BXD công bố trên các nguồn tra cứu văn bản pháp luật (thuvienphapluat.vn, luatvietnam.vn) — KHÔNG phải ảnh chụp/OCR nguyên văn Phụ lục I. Thứ tự và tên trường được giữ đúng theo nội dung tra cứu được; trước khi dùng để lập biểu mẫu nhập liệu chính thức, cần đối chiếu lại bản gốc Thông tư (Cổng TTĐT Bộ Xây dựng / Công báo).</div></div><table class="data-table"><thead><tr><th>Mục Phụ lục I</th><th>Thủ tục tương ứng</th><th>Trách nhiệm nhập liệu chính</th><th>Thời hạn chuẩn hóa</th></tr></thead><tbody><tr><td>Mục I — Thẩm định nhiệm vụ quy hoạch</td><td>Bước thẩm định nhiệm vụ QH (nếu phát sinh, ngoài phạm vi miễn trừ NQ 260/2025)</td><td>Cơ quan tổ chức lập → nhập khi trình thẩm định</td><td>05 ngày làm việc (cơ quan thẩm định chuẩn hóa)</td></tr><tr><td>Mục II — Thẩm định quy hoạch đô thị và nông thôn</td><td>Bước thẩm định quy hoạch — TT1, TT3, TT5, TT7 (và các bước thẩm định điều chỉnh TT2/TT4/TT6/TT8)</td><td>Cơ quan tổ chức lập → nhập khi trình thẩm định</td><td>05 ngày làm việc</td></tr><tr><td>Mục III — Phê duyệt nhiệm vụ quy hoạch</td><td>Bước phê duyệt nhiệm vụ QH (nếu phát sinh)</td><td>Cơ quan tổ chức lập → nhập khi trình phê duyệt</td><td>Theo tiến độ phê duyệt</td></tr><tr><td>Mục IV — Phê duyệt quy hoạch, điều chỉnh quy hoạch</td><td>Bước phê duyệt cuối — tất cả 8 thủ tục TT1–TT8</td><td>Cơ quan phê duyệt → cập nhật kết quả vào CSDL quốc gia</td><td>Ngay khi ban hành quyết định phê duyệt</td></tr></tbody></table><h2 class="sec-title"><span class="roman">2</span>Mục I — Biểu mẫu nhập liệu: Thẩm định nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch</h2><div class="form-doc qh-form" id="data-form-ttI">
+    </div><h2 class="sec-title"><span class="roman">3</span>Cấu trúc báo cáo rà soát quy hoạch (Phụ lục 1 — Cẩm nang, không phải mẫu chính thức TT16/43)</h2><div class="alert warn"><span class="alert-icon">📝</span><div><strong>Ghi chú:</strong> Nội dung dưới đây là OUTLINE cấu trúc báo cáo theo Cẩm nang hướng dẫn của Sở QH-KT TP.HCM, KHÔNG phải mẫu biểu có số hiệu chính thức của Bộ Xây dựng — dùng làm khung soạn thảo, không dùng thay thế Mẫu 05–08 khi trình cơ quan có thẩm quyền.</div></div><ol class="plain"><li>Thông tin chung về khu vực lập quy hoạch</li><li>Căn cứ pháp lý và căn cứ quy hoạch cấp trên</li><li>Hiện trạng sử dụng đất, dân cư, kiến trúc cảnh quan, hạ tầng kỹ thuật, hạ tầng xã hội</li><li>Sự cần thiết lập mới/điều chỉnh quy hoạch</li><li>Đánh giá điều kiện điều chỉnh tổng thể hoặc điều chỉnh cục bộ</li><li>Đề xuất phạm vi, tính chất, mục tiêu, chỉ tiêu chính</li><li>Đánh giá sơ bộ tác động và khả năng đáp ứng hạ tầng</li><li>Đề xuất danh mục dự án quy hoạch, nguồn kinh phí, tiến độ thực hiện</li><li>Kiến nghị cơ quan tổ chức lập, thẩm định, phê duyệt</li></ol><h2 class="sec-title"><span class="roman">4</span>Cấu trúc Báo cáo thẩm định (Phụ lục 3 — Cẩm nang)</h2><ol class="plain"><li>Thông tin hồ sơ trình thẩm định</li><li>Cơ sở pháp lý và thẩm quyền</li><li>Nhận xét về sự phù hợp với quy hoạch cấp trên</li><li>Nhận xét về ranh giới, quy mô, tính chất, chức năng</li><li>Nhận xét về chỉ tiêu quy hoạch, sử dụng đất, dân số, hạ tầng xã hội</li><li>Nhận xét về hạ tầng kỹ thuật, giao thông, môi trường</li><li>Kết quả lấy ý kiến và tiếp thu, giải trình</li><li>Các nội dung cần chỉnh sửa, bổ sung</li><li>Kết luận thẩm định và kiến nghị phê duyệt hoặc chưa phê duyệt</li></ol><h2 class="sec-title"><span class="roman">5</span>Next steps — hoàn thiện bộ mẫu biểu</h2><div class="alert info"><span class="alert-icon">➡️</span><div><strong>Khuyến nghị bổ sung:</strong> (1) Đối chiếu Mẫu 05–08 với Phụ lục I (ký hiệu bản vẽ) và Phụ lục II (CSDL quy hoạch) của TT 16/2025/TT-BXD khi đóng gói hồ sơ trình; (2) Nếu pháp luật hiện hành yêu cầu lập nhiệm vụ quy hoạch, bổ sung Mẫu 01–04 vào bộ hồ sơ; (3) Đối với điều chỉnh cục bộ trên địa bàn Gia Lai, đối chiếu QĐ 23/2025/QĐ-UBND và QĐ 23/2026/QĐ-UBND của UBND tỉnh Gia Lai.</div></div></div><div id="tab10" class="tab-content"><h2 class="sec-title"><span class="roman">1</span>Tổng quan — Cơ sở dữ liệu quốc gia về hoạt động xây dựng: dữ liệu quy hoạch đô thị & nông thôn</h2><p class="lead">Thông tư 39/2026/TT-BXD (26/06/2026) hướng dẫn chi tiết nội dung nhập, chuẩn hóa, cập nhật dữ liệu vào Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng. Phụ lục I quy định trường dữ liệu cho 4 thủ tục quy hoạch — tương ứng trực tiếp với các bước Thẩm định/Phê duyệt trong 8 thủ tục tại các tab TT1–TT8.</p><div class="alert warn"><span class="alert-icon">⚠️</span><div><strong>Fact vs. tổng hợp:</strong> Danh mục tên trường dữ liệu dưới đây được tổng hợp từ nội dung Thông tư 39/2026/TT-BXD công bố trên các nguồn tra cứu văn bản pháp luật (thuvienphapluat.vn, luatvietnam.vn) — KHÔNG phải ảnh chụp/OCR nguyên văn Phụ lục I. Thứ tự và tên trường được giữ đúng theo nội dung tra cứu được; trước khi dùng để lập biểu mẫu nhập liệu chính thức, cần đối chiếu lại bản gốc Thông tư (Cổng TTĐT Bộ Xây dựng / Công báo).</div></div><table class="data-table"><thead><tr><th>Mục Phụ lục I</th><th>Thủ tục tương ứng</th><th>Trách nhiệm nhập liệu chính</th><th>Thời hạn chuẩn hóa</th></tr></thead><tbody><tr><td>Mục I — Thẩm định nhiệm vụ quy hoạch</td><td>Bước thẩm định nhiệm vụ QH (nếu phát sinh, nếu phát sinh theo pháp luật hiện hành)</td><td>Cơ quan tổ chức lập → nhập khi trình thẩm định</td><td>05 ngày làm việc (cơ quan thẩm định chuẩn hóa)</td></tr><tr><td>Mục II — Thẩm định quy hoạch đô thị và nông thôn</td><td>Bước thẩm định quy hoạch — TT1, TT3, TT5, TT7 (và các bước thẩm định điều chỉnh TT2/TT4/TT6/TT8)</td><td>Cơ quan tổ chức lập → nhập khi trình thẩm định</td><td>05 ngày làm việc</td></tr><tr><td>Mục III — Phê duyệt nhiệm vụ quy hoạch</td><td>Bước phê duyệt nhiệm vụ QH (nếu phát sinh)</td><td>Cơ quan tổ chức lập → nhập khi trình phê duyệt</td><td>Theo tiến độ phê duyệt</td></tr><tr><td>Mục IV — Phê duyệt quy hoạch, điều chỉnh quy hoạch</td><td>Bước phê duyệt cuối — tất cả 8 thủ tục TT1–TT8</td><td>Cơ quan phê duyệt → cập nhật kết quả vào CSDL quốc gia</td><td>Ngay khi ban hành quyết định phê duyệt</td></tr></tbody></table><h2 class="sec-title"><span class="roman">2</span>Mục I — Biểu mẫu nhập liệu: Thẩm định nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch</h2><div class="form-doc qh-form" id="data-form-ttI">
       <div class="fd-title">MỤC I — THẨM ĐỊNH NHIỆM VỤ QUY HOẠCH</div>
       <div class="fd-sub fd-fill">Phụ lục I, Thông tư 39/2026/TT-BXD</div>
       <div class="qh-form-group"><div class="qh-form-group-title">Dữ liệu chung</div><div class="qh-field-row"><label>1. Tên nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>2. Địa điểm quy hoạch (xã/phường, tỉnh/thành phố)</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>3. Cấp độ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>4. Loại quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>5. Trình tự lập, điều chỉnh nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>6. Quy mô, diện tích lập quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>7. Dân số</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div></div><div class="qh-form-group"><div class="qh-form-group-title">Dữ liệu chi tiết</div><div class="qh-field-row"><label>1. Cơ quan tổ chức lập nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>2. Cơ quan thẩm định nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>3. Cơ quan phê duyệt nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>4. Quy mô dân số dự báo</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>5. Thời hạn lập quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>6. Kế hoạch thực hiện quy hoạch chung</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div><div class="qh-field-row"><label>7. Các nhiệm vụ quy hoạch, quy hoạch có liên quan</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div><div class="qh-field-row"><label>8. Chủ nhiệm lập nhiệm vụ quy hoạch</label><input type="text" class="qh-field-input" placeholder="Nhập nội dung..."></div><div class="qh-field-row"><label>9. Danh sách chủ trì các bộ môn thiết kế quy hoạch</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div><div class="qh-field-row"><label>10. Thông tin khác</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div><div class="qh-field-row"><label>11. Hồ sơ thẩm định (3 phần: cơ sở dữ liệu số cơ bản, pháp lý, địa lý GIS)</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div></div><div class="qh-form-group"><div class="qh-form-group-title">Dữ liệu kết quả giải quyết thủ tục</div><div class="qh-field-row"><label>1. Thông báo kết quả thẩm định</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div><div class="qh-field-row"><label>2. Hồ sơ nhiệm vụ quy hoạch được đóng dấu thẩm định</label><textarea class="qh-field-input" rows="2" placeholder="Nhập nội dung..."></textarea></div></div>
@@ -889,8 +665,7 @@ table.legal-table td,table.data-table td{color:#252525!important;border-bottom-c
     </div>
     <div class="brand-footer-text">
       <span class="brand-footer-label">Tài liệu tham khảo nội bộ — không thay thế văn bản quy phạm pháp luật gốc</span>
-      <div class="brand-footer-name">Bùi Anh Tuấn — 0817.40.6789</div>
-      <p class="brand-footer-desc">Biên soạn trên cơ sở Cẩm nang hướng dẫn của Sở Quy hoạch – Kiến trúc TP.HCM (7/2026) và Phụ lục III, Thông tư 43/2025/TT-BXD (09/12/2025). Khi có xung đột, áp dụng theo văn bản quy phạm pháp luật hiện hành.</p>
+      <div class="brand-footer-name">Nguyễn Xuân Nương — Xã Vĩnh Thịnh, tỉnh Gia Lai</div><p class="brand-footer-desc">Trang thực hành phục vụ công tác quy hoạch nông thôn tại xã Vĩnh Thịnh. Ưu tiên văn bản Trung ương đang hiệu lực, quy định của tỉnh Gia Lai và hồ sơ quy hoạch đã được phê duyệt tại địa phương. Cẩm nang Sở QH–KT TP.HCM (7/2026) chỉ được dùng tham khảo cấu trúc quy trình; không áp dụng cơ chế đặc thù TP.HCM cho hồ sơ tại Gia Lai.</p>
     </div>
   </div>
 </div>
